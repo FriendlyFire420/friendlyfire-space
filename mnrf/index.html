@@ -26,8 +26,19 @@
     <h1>MNRF App</h1>
     <p id="msg">Opening…</p>
     <button id="retry" type="button" hidden>Try again</button>
+    <p id="a2hs" hidden style="margin-top:1.1rem;font-size:.92rem;opacity:.9">On this Galaxy phone: open Chrome’s menu and tap Add to Home screen so the booth app stays on your home screen.</p>
     <noscript><p>Turn on JavaScript to open the app.</p></noscript>
+    <script>
+      (function () {
+        var ua = navigator.userAgent || "";
+        var android = /Android/i.test(ua);
+        var chrome = /Chrome/i.test(ua) && !/Edg|OPR|Firefox/i.test(ua);
+        var stand = window.matchMedia && window.matchMedia("(display-mode: standalone)").matches;
+        var el = document.getElementById("a2hs");
+        if (el && android && chrome && !stand) el.hidden = false;
+      })();
+    </script>
   </main>
-  <script src="../go/go.js?v=2"></script>
+  <script src="../go/go.js?v=20261124boothux24"></script>
 </body>
 </html>
