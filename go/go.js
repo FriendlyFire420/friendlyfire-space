@@ -1,8 +1,9 @@
 /* Permanent app addresses (friendlyfire.space/mnrf, /media, /finance).
-   The Dojo PC writes each app's current Cloudflare quick-tunnel link to go/<app>.txt; this page
-   reads it fresh (GitHub API, then raw, then the Pages copy) and forwards. Apps are password-protected.
-   2026.11.24-boothux24: MNRF may be a Dojo Funnel URL (https://dojo.tail37ccae.ts.net/booth),
-   not only a trycloudflare quick tunnel. Media and finance are unchanged. */
+   Each go/<app>.txt holds the Dojo Funnel path for that app
+   (https://dojo.tail37ccae.ts.net/booth, /media, /finance). This page
+   reads it fresh (GitHub API, then raw, then the Pages copy) and forwards.
+   2026.11.27-afterreset1: only Funnel URLs are accepted. Quick-tunnel
+   (trycloudflare) links are no longer used. Sign-in is the Dojo Hub login. */
 (function () {
   var app = document.documentElement.getAttribute("data-app");
   var REPO = "FriendlyFire420/friendlyfire-space";
@@ -12,9 +13,8 @@
     { url: "https://raw.githubusercontent.com/" + REPO + "/main/go/" + app + ".txt?t=" + t },
     { url: "/go/" + app + ".txt?t=" + t }
   ];
-  var okCf = /^https:\/\/[a-z0-9-]+\.trycloudflare\.com\/?$/i;
   var okFunnel = /^https:\/\/dojo\.tail37ccae\.ts\.net(?:\/[A-Za-z0-9._~/-]*)?$/i;
-  function okUrl(u) { return okCf.test(u) || okFunnel.test(u); }
+  function okUrl(u) { return okFunnel.test(u); }
   var msg = document.getElementById("msg"), retry = document.getElementById("retry");
   function get(i) {
     if (i >= sources.length) return Promise.resolve(null);
