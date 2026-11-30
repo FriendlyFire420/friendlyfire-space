@@ -663,3 +663,43 @@ a:focus-visible, button:focus-visible {
 /* About: Dojo bus photos */
 .dojo-gallery { grid-template-columns: repeat(3, 1fr); gap: 0.6rem; margin: 1rem 0 1.5rem; }
 .dojo-gallery img { aspect-ratio: 4 / 3; }
+
+/* Patrons Only glass page */
+.page-hero .patron-lead { max-width: 44rem; }
+.page-hero .patron-tiers {
+  margin: 0.85rem 0 1.15rem;
+  color: var(--ember-hot);
+  font-size: 0.95rem;
+  font-weight: 600;
+  max-width: 44rem;
+}
+.page-hero .hero-actions { margin-bottom: 0.25rem; }
+.avail-lock {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.72rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--ember-hot);
+  background: rgba(123, 77, 255, 0.16);
+  border: 1px solid rgba(123, 77, 255, 0.4);
+  padding: 0.25rem 0.7rem; border-radius: 999px;
+}
+.avail-lock svg { flex: 0 0 auto; }
+.patron-empty {
+  text-align: center;
+  padding: 3.25rem 1.75rem;
+  background: var(--bg-card);
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius);
+}
+.patron-empty .avail-lock { margin-bottom: 1.1rem; }
+.patron-empty h2 {
+  margin: 0 0 0.6rem;
+  font-size: clamp(1.35rem, 3vw, 1.85rem);
+  line-height: 1.25;
+}
+.patron-empty p {
+  margin: 0 auto;
+  max-width: 34rem;
+  color: var(--text-muted);
+}

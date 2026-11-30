@@ -5,7 +5,7 @@
 <script>
 (function(){
   var p=location.pathname.replace(/\/+$/,'').replace(/\.html$/,'').toLowerCase();
-  var pages=['about','available','distributor','pax-dei','performing','photos','ren-fair','youtube'];
+  var pages=['about','available','distributor','patrons','pax-dei','performing','photos','ren-fair','youtube'];
   var map={'':'/','/home':'/','/index':'/'};
   pages.forEach(function(n){map['/'+n]='/'+n;});
   var t=map[p];
