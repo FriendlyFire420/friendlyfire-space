@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Available Glass | Friendly Fire</title>
   <meta name="description" content="One-of-a-kind handmade glass from Friendly Fire that is available to buy right now.">
-  <link rel="stylesheet" href="styles.css?v=4">
+  <link rel="stylesheet" href="styles.css?v=6">
   <link rel="icon" href="assets/img-001.png" type="image/png">
 </head>
 <body>
@@ -17,18 +17,22 @@
         Friendly <span class="fire">Fire</span>
       </a>
       <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false">☰</button>
-      <ul class="nav-links">
+            <ul class="nav-links">
         <li><a href="index.html">Home</a></li>
-        <li><a href="pax-dei.html">Pax Dei</a></li>
-        <li><a href="youtube.html">YouTube</a></li>
+        <li class="nav-item has-sub is-current">
+          <button class="nav-sub-toggle" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="nav-glass">Glass</button>
+          <ul class="nav-sub" id="nav-glass">
+            <li><a class="active" href="available.html" aria-current="page">Available Glass</a></li>
+            <li><a href="patrons.html">Patrons Only</a></li>
+            <li><a href="distributor.html">Distributor</a></li>
+          </ul>
+        </li>
         <li><a href="photos.html">Photos</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a class="active" href="available.html">Available Glass</a></li>
-        <li><a href="patrons.html">Patrons Only</a></li>
-        <li><a href="ren-fair.html">Ren Fair</a></li>
         <li><a href="performing.html">Performing</a></li>
         <li><a href="/wedding/">Wedding</a></li>
-        <li><a href="distributor.html">Distributor</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="pax-dei.html">Pax Dei</a></li>
+        <li><a href="ren-fair.html">Ren Fair</a></li>
         <li><a class="store-link" href="https://shop.spreadshirt.com/friendly-fire/" target="_blank" rel="noopener">Store</a></li>
       </ul>
     </div>
@@ -238,6 +242,6 @@
   <button type="button" class="lightbox-close" aria-label="Close">&times;</button>
   <img src="" alt="">
 </div>
-  <script src="app.js?v=4"></script>
+  <script src="app.js?v=5"></script>
 </body>
 </html>

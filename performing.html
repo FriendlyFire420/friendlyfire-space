@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Performing | Friendly Fire</title>
   <meta name="description" content="Mason &amp; Cheetah, fire performance artists. Home of Parafuego: only a few people on Earth have this skill. True fire bending. Now booking events.">
-  <link rel="stylesheet" href="styles.css?v=4">
+  <link rel="stylesheet" href="styles.css?v=6">
   <link rel="icon" href="assets/img-001.png" type="image/png">
   <style>
     /* Performing page */
@@ -34,18 +34,22 @@
         Friendly <span class="fire">Fire</span>
       </a>
       <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false">☰</button>
-      <ul class="nav-links">
+            <ul class="nav-links">
         <li><a href="index.html">Home</a></li>
-        <li><a href="pax-dei.html">Pax Dei</a></li>
-        <li><a href="youtube.html">YouTube</a></li>
+        <li class="nav-item has-sub">
+          <button class="nav-sub-toggle" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="nav-glass">Glass</button>
+          <ul class="nav-sub" id="nav-glass">
+            <li><a href="available.html">Available Glass</a></li>
+            <li><a href="patrons.html">Patrons Only</a></li>
+            <li><a href="distributor.html">Distributor</a></li>
+          </ul>
+        </li>
         <li><a href="photos.html">Photos</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="available.html">Available Glass</a></li>
-        <li><a href="patrons.html">Patrons Only</a></li>
-        <li><a href="ren-fair.html">Ren Fair</a></li>
-        <li><a class="active" href="performing.html">Performing</a></li>
+        <li><a class="active" href="performing.html" aria-current="page">Performing</a></li>
         <li><a href="/wedding/">Wedding</a></li>
-        <li><a href="distributor.html">Distributor</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="pax-dei.html">Pax Dei</a></li>
+        <li><a href="ren-fair.html">Ren Fair</a></li>
         <li><a class="store-link" href="https://shop.spreadshirt.com/friendly-fire/" target="_blank" rel="noopener">Store</a></li>
       </ul>
     </div>
@@ -181,6 +185,6 @@
   <button type="button" class="lightbox-close" aria-label="Close">&times;</button>
   <img src="" alt="">
 </div>
-  <script src="app.js?v=4"></script>
+  <script src="app.js?v=5"></script>
 </body>
 </html>
