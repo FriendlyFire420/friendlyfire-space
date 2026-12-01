@@ -58,8 +58,7 @@
       "Days: " + days,
       "Camping: " + (payload.camping || "(not specified)"),
       "Camping type: " + (payload.camp_type ? (CAMP_TYPE_LABELS[payload.camp_type] || payload.camp_type) : "(not specified)"),
-      "Dietary needs: " + (payload.dietary || "(none)"),
-      "Soft-food option: " + (payload.soft_food ? "yes" : "no")
+      "Dietary needs: " + (payload.dietary || "(none)")
     ];
     return "mailto:" + fallbackEmail
       + "?subject=" + encodeURIComponent("Wedding RSVP - " + payload.name)
@@ -127,7 +126,6 @@
       camping: camping ? camping.value : "",
       camp_type: campType && camping && camping.value === "yes" ? campType.value : "",
       dietary: val("dietary"),
-      soft_food: form.elements.soft_food.checked,
       added_via: "public-rsvp",
       elapsed_ms: Date.now() - loadedAt,
       website: ""
