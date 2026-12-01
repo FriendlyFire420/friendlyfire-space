@@ -7,10 +7,29 @@
   <!-- Unlisted page: noindex, not in the site menu or sitemap.
        Standalone under /wedding/ with local styles.css, app.js, and assets. -->
   <title>Mason &amp; Cheetah | FriendlyFire.Space</title>
-  <link rel="stylesheet" href="styles.css?v=6">
+  <link rel="stylesheet" href="styles.css?v=8">
   <link rel="icon" href="assets/img-001.png" type="image/png">
 </head>
 <body>
+  <div class="ember-sky" aria-hidden="true"></div>
+  <div class="ember-field" aria-hidden="true">
+    <span style="--i:0"></span>
+    <span style="--i:1"></span>
+    <span style="--i:2"></span>
+    <span style="--i:3"></span>
+    <span style="--i:4"></span>
+    <span style="--i:5"></span>
+    <span style="--i:6"></span>
+    <span style="--i:7"></span>
+    <span style="--i:8"></span>
+    <span style="--i:9"></span>
+    <span style="--i:10"></span>
+    <span style="--i:11"></span>
+    <span style="--i:12"></span>
+    <span style="--i:13"></span>
+    <span style="--i:14"></span>
+    <span style="--i:15"></span>
+  </div>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="nav-inner">
@@ -28,8 +47,8 @@
       <h1>Mason <span class="accent">&amp;</span> Cheetah</h1>
       <p class="wedding-hash">#MasonAndCheetah</p>
 
-      <figure class="couple-photo">
-        <img src="assets/couple.jpg" width="1600" height="1063" alt="Mason and Cheetah standing together and smiling in the evening light">
+      <figure class="couple-photo couple-photo-portrait">
+        <img src="assets/couple-hug.jpg?v=1" width="1200" height="1807" alt="Mason and Cheetah hugging and smiling in the evening light">
       </figure>
 
       <p class="wedding-when">Join us Thursday, June 24 through Sunday, June 27, 2027, at the family farm near Bricelyn, Minnesota. It's a festival-style weekend with camping on site.</p>
@@ -58,7 +77,7 @@
         <h2 id="rsvp-title">RSVP</h2>
         <p class="rsvp-lead">Let us know if you're coming so we can plan the weekend. Your answers are private. Only Mason and Cheetah see them, and they never show up on this page.</p>
 
-        <form id="rsvp-form" class="rsvp-form" novalidate data-endpoint="" data-fallback-email="burnthings@friendlyfire.space">
+        <form id="rsvp-form" class="rsvp-form" novalidate data-endpoint="https://dojo.tail37ccae.ts.net/wedding/rsvp" data-fallback-email="burnthings@friendlyfire.space">
           <div class="hp-field" aria-hidden="true">
             <label for="rsvp-website">Leave this field empty</label>
             <input type="text" id="rsvp-website" name="website" tabindex="-1" autocomplete="off">
@@ -140,8 +159,8 @@
 
         <div class="rsvp-thanks" id="rsvp-thanks" hidden tabindex="-1">
           <h3>Thank you!</h3>
-          <p id="rsvp-thanks-msg">We got your RSVP. We'll send updates as the details come together.</p>
-          <p class="rsvp-mail-note" id="rsvp-mail-note" hidden>Our RSVP inbox isn't hooked up yet, so we opened an email for you. Just hit send!</p>
+          <p id="rsvp-thanks-msg">Thank you so much — we got your RSVP. We'll send updates as the details come together.</p>
+          <p class="rsvp-mail-note" id="rsvp-mail-note" hidden>The RSVP inbox couldn't be reached, so we opened an email for you. Just hit send!</p>
           <p class="rsvp-mail-backup" id="rsvp-mail-backup" hidden>If the email window didn't open, email us at <a id="rsvp-mail-link" href="mailto:burnthings@friendlyfire.space">burnthings@friendlyfire.space</a>.</p>
         </div>
       </section>
@@ -191,6 +210,6 @@
     </div>
   </footer>
   <script src="app.js?v=5"></script>
-  <script src="rsvp.js?v=2"></script>
+  <script src="rsvp.js?v=3"></script>
 </body>
 </html>
