@@ -741,6 +741,16 @@ a:focus-visible, button:focus-visible {
   color: var(--ember-hot);
 }
 .weekend-sched .plan { color: var(--text); }
+.weekend-sched .plan-detail {
+  grid-column: 1 / -1;
+  margin: 0.4rem 0 0;
+  font-size: 0.98rem;
+  line-height: 1.6;
+  color: var(--text);
+}
+.rsvp-form .check-firewalk {
+  margin: 0.25rem 0 1.4rem;
+}
 
 .costs-note {
   font-size: 1.05rem;
@@ -900,68 +910,18 @@ body {
   pointer-events: none;
   overflow: hidden;
 }
-.ember-field span {
-  position: absolute;
-  bottom: -16px;
-  left: calc(2% + (var(--i) * 3.05%));
-  width: calc(5px + (var(--i) * 0.45px));
-  height: calc(5px + (var(--i) * 0.45px));
-  border-radius: 50%;
-  background: radial-gradient(circle, #fff3c2 0%, #ff9a2a 45%, #ff3d00 70%, transparent 80%);
-  box-shadow: 0 0 16px 4px rgba(255, 100, 20, 0.75);
-  animation: ember-rise calc(8s + var(--i) * 0.45s) linear infinite;
-  animation-delay: calc(var(--i) * -0.7s);
-  opacity: 0.95;
-}
-.ember-field span:nth-child(odd) { left: calc(4% + (var(--i) * 2.9%)); }
-.ember-field span:nth-child(3n) { width: 11px; height: 11px; filter: saturate(1.3); }
-.ember-field span:nth-child(4n) { width: 8px; height: 14px; border-radius: 50% 50% 40% 40%; }
-.ember-field span:nth-child(5n) { box-shadow: 0 0 22px 6px rgba(255, 160, 40, 0.85); }
-.ember-field span:nth-child(1) { --drift: 18px; }
-.ember-field span:nth-child(2) { --drift: -22px; }
-.ember-field span:nth-child(3) { --drift: 36px; }
-.ember-field span:nth-child(4) { --drift: -30px; }
-.ember-field span:nth-child(5) { --drift: 14px; }
-.ember-field span:nth-child(6) { --drift: -18px; }
-.ember-field span:nth-child(7) { --drift: 40px; }
-.ember-field span:nth-child(8) { --drift: -28px; }
-.ember-field span:nth-child(9) { --drift: 16px; }
-.ember-field span:nth-child(10) { --drift: -24px; }
-.ember-field span:nth-child(11) { --drift: 32px; }
-.ember-field span:nth-child(12) { --drift: -20px; }
-.ember-field span:nth-child(13) { --drift: 22px; }
-.ember-field span:nth-child(14) { --drift: -34px; }
-.ember-field span:nth-child(15) { --drift: 12px; }
-.ember-field span:nth-child(16) { --drift: -16px; }
-.ember-field span:nth-child(17) { --drift: 28px; }
-.ember-field span:nth-child(18) { --drift: -26px; }
-.ember-field span:nth-child(19) { --drift: 18px; }
-.ember-field span:nth-child(20) { --drift: -22px; }
-.ember-field span:nth-child(21) { --drift: 36px; }
-.ember-field span:nth-child(22) { --drift: -30px; }
-.ember-field span:nth-child(23) { --drift: 14px; }
-.ember-field span:nth-child(24) { --drift: -18px; }
-.ember-field span:nth-child(25) { --drift: 40px; }
-.ember-field span:nth-child(26) { --drift: -28px; }
-.ember-field span:nth-child(27) { --drift: 16px; }
-.ember-field span:nth-child(28) { --drift: -24px; }
-.ember-field span:nth-child(29) { --drift: 32px; }
-.ember-field span:nth-child(30) { --drift: -20px; }
-.ember-field span:nth-child(31) { --drift: 22px; }
-.ember-field span:nth-child(32) { --drift: -34px; }
-
-@keyframes ember-rise {
-  0%   { transform: translate3d(0, 0, 0) scale(1); opacity: 0; }
-  8%   { opacity: 1; }
-  60%  { opacity: 0.7; }
-  100% { transform: translate3d(var(--drift, 20px), -115vh, 0) scale(0.3); opacity: 0; }
+.ember-field canvas,
+.flame-bed canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
 }
 
-/* Flames rising from the bottom edge */
+/* Flames along the bottom edge (canvas in fire.js; ::before is the static glow) */
 .flame-bed {
   position: fixed;
   left: 0; right: 0; bottom: 0;
-  height: 320px;
+  height: 280px;
   z-index: 0;
   pointer-events: none;
   overflow: hidden;
@@ -971,35 +931,10 @@ body {
   position: absolute;
   inset: 0;
   background: linear-gradient(to top,
-    rgba(255, 30, 0, 0.7) 0%,
-    rgba(255, 90, 0, 0.38) 28%,
-    rgba(255, 140, 30, 0.14) 55%,
+    rgba(255, 25, 0, 0.55) 0%,
+    rgba(255, 90, 0, 0.28) 30%,
+    rgba(255, 140, 30, 0.1) 58%,
     transparent 100%);
-}
-.flame-bed i {
-  position: absolute;
-  bottom: -30px;
-  left: calc(var(--f) * 7.2%);
-  width: calc(36px + (var(--f) * 3px));
-  height: calc(140px + (var(--f) * 10px));
-  border-radius: 50% 50% 20% 20% / 70% 70% 20% 20%;
-  background: radial-gradient(ellipse at 50% 85%, #fff4c2 0%, #ffb347 18%, #ff6b1a 48%, #ff2a00 72%, transparent 82%);
-  filter: blur(5px);
-  opacity: 0.85;
-  mix-blend-mode: screen;
-  transform-origin: 50% 100%;
-  animation: flame-flicker calc(0.7s + (var(--f) * 0.08s)) ease-in-out infinite alternate;
-}
-.flame-bed i:nth-child(odd) {
-  left: calc(3% + var(--f) * 7%);
-  height: calc(170px + (var(--f) * 8px));
-  animation-duration: calc(0.9s + (var(--f) * 0.07s));
-}
-.flame-bed i:nth-child(3n) { width: 70px; height: 230px; filter: blur(7px); opacity: 0.7; }
-
-@keyframes flame-flicker {
-  from { transform: scaleX(0.85) scaleY(1) rotate(-3deg); opacity: 0.7; }
-  to   { transform: scaleX(1.15) scaleY(1.18) rotate(3deg); opacity: 1; }
 }
 
 .site-header, .site-footer, main { position: relative; z-index: 1; }
@@ -1141,19 +1076,17 @@ body {
 @media (max-width: 520px) {
   body { background-attachment: scroll; }
   .couple-photo-portrait { max-width: 16.5rem; }
-  .ember-field span:nth-child(n+16) { display: none; }
   .flame-bed { height: 200px; }
-  .flame-bed i:nth-child(n+8) { display: none; }
   .wedding-page .gift-wrap { padding: 1.5rem 1rem 1.85rem; }
   .ember-sky { animation: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .ember-field,
-  .flame-bed i { display: none; }
+  .ember-field { display: none; }
   .ember-sky,
   .wedding-page .btn-primary,
   .rsvp-submit { animation: none !important; }
   * { animation: none !important; transition: none !important; }
-  .flame-bed::before { opacity: 0.7; }
+  .flame-bed canvas { display: none; }
+  .flame-bed::before { opacity: 0.85; }
 }

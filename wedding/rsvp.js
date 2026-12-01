@@ -58,6 +58,7 @@
       "Days: " + days,
       "Camping: " + (payload.camping || "(not specified)"),
       "Camping type: " + (payload.camp_type ? (CAMP_TYPE_LABELS[payload.camp_type] || payload.camp_type) : "(not specified)"),
+      "Fire walk: " + (payload.fire_walk ? "yes" : "no"),
       "Dietary needs: " + (payload.dietary || "(none)")
     ];
     return "mailto:" + fallbackEmail
@@ -126,6 +127,7 @@
       camping: camping ? camping.value : "",
       camp_type: campType && camping && camping.value === "yes" ? campType.value : "",
       dietary: val("dietary"),
+      fire_walk: !!(form.elements.fire_walk && form.elements.fire_walk.checked),
       added_via: "public-rsvp",
       elapsed_ms: Date.now() - loadedAt,
       website: ""

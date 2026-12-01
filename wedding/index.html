@@ -7,60 +7,16 @@
   <!-- Unlisted page: noindex, not in the sitemap.
        Standalone under /wedding/ with local styles.css, app.js, and assets. -->
   <title>Mason &amp; Cheetah | FriendlyFire.Space</title>
-  <link rel="stylesheet" href="styles.css?v=10">
+  <link rel="stylesheet" href="styles.css?v=12">
   <link rel="icon" href="assets/img-001.png" type="image/png">
 </head>
 <body>
   <div class="ember-sky" aria-hidden="true"></div>
   <div class="ember-field" aria-hidden="true">
-    <span style="--i:0"></span>
-    <span style="--i:1"></span>
-    <span style="--i:2"></span>
-    <span style="--i:3"></span>
-    <span style="--i:4"></span>
-    <span style="--i:5"></span>
-    <span style="--i:6"></span>
-    <span style="--i:7"></span>
-    <span style="--i:8"></span>
-    <span style="--i:9"></span>
-    <span style="--i:10"></span>
-    <span style="--i:11"></span>
-    <span style="--i:12"></span>
-    <span style="--i:13"></span>
-    <span style="--i:14"></span>
-    <span style="--i:15"></span>
-    <span style="--i:16"></span>
-    <span style="--i:17"></span>
-    <span style="--i:18"></span>
-    <span style="--i:19"></span>
-    <span style="--i:20"></span>
-    <span style="--i:21"></span>
-    <span style="--i:22"></span>
-    <span style="--i:23"></span>
-    <span style="--i:24"></span>
-    <span style="--i:25"></span>
-    <span style="--i:26"></span>
-    <span style="--i:27"></span>
-    <span style="--i:28"></span>
-    <span style="--i:29"></span>
-    <span style="--i:30"></span>
-    <span style="--i:31"></span>
+    <canvas id="ember-canvas"></canvas>
   </div>
   <div class="flame-bed" aria-hidden="true">
-    <i style="--f:0"></i>
-    <i style="--f:1"></i>
-    <i style="--f:2"></i>
-    <i style="--f:3"></i>
-    <i style="--f:4"></i>
-    <i style="--f:5"></i>
-    <i style="--f:6"></i>
-    <i style="--f:7"></i>
-    <i style="--f:8"></i>
-    <i style="--f:9"></i>
-    <i style="--f:10"></i>
-    <i style="--f:11"></i>
-    <i style="--f:12"></i>
-    <i style="--f:13"></i>
+    <canvas id="fire-canvas"></canvas>
   </div>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
@@ -90,9 +46,10 @@
           <span class="day">Thursday, June 24</span>
           <span class="plan">Preparty and camp setup</span>
         </li>
-        <li>
+        <li class="sched-friday">
           <span class="day">Friday, June 25</span>
           <span class="plan">Fire walk night</span>
+          <p class="plan-detail">Yes, a real one. Kick off your shoes, face the coals and walk across fire under the Minnesota sky, with music going and the whole crew cheering you on. Want to walk? Check the box on your RSVP. 🔥</p>
         </li>
         <li>
           <span class="day">Saturday, June 26</span>
@@ -183,6 +140,11 @@
             <textarea id="rsvp-diet" name="dietary" rows="3" maxlength="500" placeholder="Vegetarian, gluten-free, nut allergy, soft food, and so on"></textarea>
           </div>
 
+          <label class="check check-opt check-firewalk">
+            <input type="checkbox" name="fire_walk" id="rsvp-fire-walk">
+            <span>I want to do the fire walk! 🔥 (Friday, June 25, 2027)</span>
+          </label>
+
           <button type="submit" class="btn btn-primary rsvp-submit">Send our RSVP</button>
           <p class="form-status" id="rsvp-status" role="status" aria-live="polite"></p>
         </form>
@@ -199,7 +161,7 @@
       <p class="gift-heart" aria-hidden="true">🔥</p>
       <p class="gift-note">Thank you so much for celebrating with us! We live full time on our bus, the Dojo, so space is tight and every little thing has to earn its spot. Cash gifts help us the most, and we're grateful for every bit of love you send our way.</p>
 
-      <p class="costs-note">Hosting a whole weekend means covering porta-potties, music, the fire walk and food, so if you're able, a suggested $100 per person in our Weekend Celebration Costs fund on Zola helps a ton. No one will be turned away.</p>
+      <p class="costs-note">We're throwing a whole weekend: live music to dance to all night, a real fire walk, good food and a farm full of friends. Hosting all of that means covering porta-potties, the music, the fire walk and food, so if you're able, a suggested $100 per person in our Weekend Celebration Costs fund helps make it happen. No one will be turned away.</p>
 
       <div class="gift-grid">
         <div class="gift-card">
@@ -217,8 +179,8 @@
       <div class="flame-div" aria-hidden="true"></div>
       <section class="gifts-go" aria-labelledby="gifts-go-title">
         <h2 id="gifts-go-title">Where your gifts go</h2>
-        <p>Gifts and the cash funds go toward building out the Dojo, our bus home and glass studio. Most of what's on our Zola registry is plumbing parts for that build.</p>
-        <p>The Weekend Celebration Costs fund is different. It covers the party itself: porta-potties, music, the fire walk and food.</p>
+        <p>Every gift and every dollar on our Zola goes toward something we've been dreaming about for a long, long time: running hot water and a real shower in the Dojo, the bus we live and make glass in. After years of making do, that means more to us than we can say, and we're so grateful to anyone who helps us get there. Thank you, truly. 🔥🚿</p>
+        <p>The Weekend Celebration Costs fund is separate. It covers the party itself: porta-potties, music, the fire walk and food.</p>
       </section>
 
       <div class="flame-div" aria-hidden="true"></div>
@@ -242,7 +204,8 @@
       </div>
     </div>
   </footer>
+  <script src="fire.js?v=2"></script>
   <script src="app.js?v=5"></script>
-  <script src="rsvp.js?v=4"></script>
+  <script src="rsvp.js?v=5"></script>
 </body>
 </html>
