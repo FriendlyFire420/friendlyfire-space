@@ -7,7 +7,7 @@
   <!-- Unlisted page: noindex, not in the site menu or sitemap.
        Standalone under /wedding/ with local styles.css, app.js, and assets. -->
   <title>Mason &amp; Cheetah | FriendlyFire.Space</title>
-  <link rel="stylesheet" href="styles.css?v=5">
+  <link rel="stylesheet" href="styles.css?v=6">
   <link rel="icon" href="assets/img-001.png" type="image/png">
 </head>
 <body>
@@ -52,6 +52,99 @@
           <span class="plan">Pack-up</span>
         </li>
       </ol>
+      <p class="more-soon">More details on food, music, camping and what to bring are coming as we figure them out, so check back here!</p>
+
+      <section class="rsvp" id="rsvp" aria-labelledby="rsvp-title">
+        <h2 id="rsvp-title">RSVP</h2>
+        <p class="rsvp-lead">Let us know if you're coming so we can plan the weekend. Your answers are private. Only Mason and Cheetah see them, and they never show up on this page.</p>
+
+        <form id="rsvp-form" class="rsvp-form" novalidate data-endpoint="" data-fallback-email="burnthings@friendlyfire.space">
+          <div class="hp-field" aria-hidden="true">
+            <label for="rsvp-website">Leave this field empty</label>
+            <input type="text" id="rsvp-website" name="website" tabindex="-1" autocomplete="off">
+          </div>
+
+          <div class="field">
+            <label for="rsvp-name">Your name <span class="req">(required)</span></label>
+            <input type="text" id="rsvp-name" name="name" autocomplete="name" maxlength="120" required>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="rsvp-email">Email <span class="req">(required)</span></label>
+              <input type="email" id="rsvp-email" name="email" autocomplete="email" inputmode="email" maxlength="160" required>
+            </div>
+            <div class="field">
+              <label for="rsvp-phone">Phone <span class="opt">(optional)</span></label>
+              <input type="tel" id="rsvp-phone" name="phone" autocomplete="tel" inputmode="tel" maxlength="40">
+            </div>
+          </div>
+
+          <label class="check check-opt">
+            <input type="checkbox" name="updates_opt_in" checked>
+            <span>Send me updates about the weekend.</span>
+          </label>
+
+          <fieldset class="field">
+            <legend>Are you coming? <span class="req">(required)</span></legend>
+            <div class="choices">
+              <label class="choice"><input type="radio" name="coming" value="yes" required><span>Yes</span></label>
+              <label class="choice"><input type="radio" name="coming" value="maybe"><span>Maybe</span></label>
+              <label class="choice"><input type="radio" name="coming" value="no"><span>No</span></label>
+            </div>
+          </fieldset>
+
+          <div class="field field-narrow">
+            <label for="rsvp-party">How many in your party, including you?</label>
+            <input type="number" id="rsvp-party" name="party_size" min="1" max="12" value="1" inputmode="numeric">
+          </div>
+
+          <fieldset class="field">
+            <legend>Which days will you be there?</legend>
+            <div class="checks">
+              <label class="check"><input type="checkbox" name="days" value="2027-06-24"><span>Thu, June 24, 2027</span></label>
+              <label class="check"><input type="checkbox" name="days" value="2027-06-25"><span>Fri, June 25, 2027</span></label>
+              <label class="check"><input type="checkbox" name="days" value="2027-06-26"><span>Sat, June 26, 2027</span></label>
+              <label class="check"><input type="checkbox" name="days" value="2027-06-27"><span>Sun, June 27, 2027</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="field">
+            <legend>Camping on site?</legend>
+            <div class="choices">
+              <label class="choice"><input type="radio" name="camping" value="yes"><span>Yes</span></label>
+              <label class="choice"><input type="radio" name="camping" value="no"><span>No</span></label>
+            </div>
+            <div class="camp-type" id="camp-type" hidden>
+              <span class="sub-legend">What are you bringing?</span>
+              <div class="choices">
+                <label class="choice"><input type="radio" name="camp_type" value="tent"><span>Tent</span></label>
+                <label class="choice"><input type="radio" name="camp_type" value="rv"><span>RV</span></label>
+                <label class="choice"><input type="radio" name="camp_type" value="van"><span>Van/bus/car camping</span></label>
+              </div>
+            </div>
+          </fieldset>
+
+          <div class="field">
+            <label for="rsvp-diet">Dietary needs or allergies</label>
+            <textarea id="rsvp-diet" name="dietary" rows="3" maxlength="500" placeholder="Vegetarian, gluten free, nut allergy, and so on"></textarea>
+            <label class="check check-soft">
+              <input type="checkbox" name="soft_food" value="true">
+              <span>I'd like a soft-food option. (Mason and Cheetah both need one, so we're planning for it.)</span>
+            </label>
+          </div>
+
+          <button type="submit" class="btn btn-primary rsvp-submit">Send our RSVP</button>
+          <p class="form-status" id="rsvp-status" role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="rsvp-thanks" id="rsvp-thanks" hidden tabindex="-1">
+          <h3>Thank you!</h3>
+          <p id="rsvp-thanks-msg">We got your RSVP. We'll send updates as the details come together.</p>
+          <p class="rsvp-mail-note" id="rsvp-mail-note" hidden>Our RSVP inbox isn't hooked up yet, so we opened an email for you. Just hit send!</p>
+          <p class="rsvp-mail-backup" id="rsvp-mail-backup" hidden>If the email window didn't open, email us at <a id="rsvp-mail-link" href="mailto:burnthings@friendlyfire.space">burnthings@friendlyfire.space</a>.</p>
+        </div>
+      </section>
 
       <p class="gift-heart" aria-hidden="true">🔥</p>
       <p class="gift-note">Thank you so much for celebrating with us! We live full time on our bus, the Dojo, so space is tight and every little thing has to earn its spot. Cash gifts help us the most, and we're grateful for every bit of love you send our way.</p>
@@ -70,6 +163,12 @@
           <a class="btn btn-primary" href="https://cash.app/$FriendlyFireGlass420" target="_blank" rel="noopener">Send with Cash App</a>
         </div>
       </div>
+
+      <section class="gifts-go" aria-labelledby="gifts-go-title">
+        <h2 id="gifts-go-title">Where your gifts go</h2>
+        <p>Gifts and the cash funds go toward building out the Dojo, our bus home and glass studio. Most of what's on our Zola registry is plumbing parts for that build.</p>
+        <p>The Weekend Celebration Costs fund is different. It covers the party itself: porta-potties, music, the fire walk and food.</p>
+      </section>
 
       <div class="cta-band">
         <h2>Prefer to give a gift?</h2>
@@ -92,5 +191,6 @@
     </div>
   </footer>
   <script src="app.js?v=5"></script>
+  <script src="rsvp.js?v=2"></script>
 </body>
 </html>

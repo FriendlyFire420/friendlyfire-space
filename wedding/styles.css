@@ -762,3 +762,106 @@ a:focus-visible, button:focus-visible {
   .gift-note, .wedding-when, .costs-note { font-size: 1.05rem; }
   .wedding-page { padding-top: 1.75rem; padding-bottom: 2.5rem; }
 }
+
+/* More-details note */
+.more-soon {
+  margin: 0.9rem auto 0;
+  max-width: 32rem;
+  font-size: 0.98rem;
+  line-height: 1.6;
+  font-style: italic;
+  color: var(--text-muted);
+}
+
+/* RSVP form */
+.rsvp { margin: 2.25rem 0 1rem; text-align: left; }
+.rsvp h2 { margin: 0 0 0.5rem; text-align: center; font-size: clamp(1.6rem, 5vw, 2rem); color: var(--ember-hot); }
+.rsvp-lead { text-align: center; color: var(--text-muted); margin: 0 auto 1.25rem; max-width: 34rem; }
+.rsvp-form {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem 1.4rem;
+}
+.rsvp-form .field { margin: 0 0 1.15rem; border: 0; padding: 0; min-width: 0; }
+.rsvp-form label, .rsvp-form legend, .rsvp-form .sub-legend { font-weight: 700; display: block; margin: 0 0 0.4rem; padding: 0; color: var(--text); }
+.rsvp-form .req { color: var(--ember-hot); font-weight: 600; font-size: 0.85em; }
+.rsvp-form .opt { color: var(--text-muted); font-weight: 500; font-size: 0.85em; }
+.rsvp-form input[type="text"], .rsvp-form input[type="email"], .rsvp-form input[type="tel"],
+.rsvp-form input[type="number"], .rsvp-form textarea {
+  width: 100%;
+  font: inherit;
+  font-size: 1rem;
+  color: var(--text);
+  background: var(--bg-elev);
+  border: 1px solid var(--border-strong);
+  border-radius: 10px;
+  padding: 0.7rem 0.8rem;
+}
+.rsvp-form textarea { resize: vertical; min-height: 5rem; }
+.rsvp-form input:focus-visible, .rsvp-form textarea:focus-visible { outline: 2px solid var(--ember); outline-offset: 2px; }
+.field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.field-narrow input[type="number"] { width: 7rem; }
+.choices { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.choice { margin: 0; cursor: pointer; }
+.choice input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.choice span {
+  display: inline-block;
+  min-width: 5rem;
+  text-align: center;
+  padding: 0.65rem 1.1rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-elev);
+  font-weight: 600;
+}
+.choice input:checked + span { background: linear-gradient(135deg, var(--flame), var(--ember-hot)); color: #1a0a00; border-color: transparent; }
+.choice input:focus-visible + span { outline: 2px solid var(--ember); outline-offset: 2px; }
+.checks { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem 1rem; }
+.check { display: flex; align-items: flex-start; gap: 0.6rem; margin: 0; font-weight: 500 !important; cursor: pointer; }
+.check input { width: 1.25rem; height: 1.25rem; margin: 0.15rem 0 0; accent-color: var(--ember); flex: none; }
+.check-opt { margin: 0 0 1.25rem; }
+.check-soft { margin-top: 0.75rem; color: var(--text-muted); }
+.camp-type { margin-top: 0.9rem; }
+.hp-field { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.rsvp-submit { width: 100%; font-size: 1.05rem; padding: 0.9rem 1.35rem; margin-top: 0.4rem; }
+.rsvp-submit:disabled { opacity: 0.6; cursor: wait; }
+.form-status { min-height: 1.4rem; margin: 0.75rem 0 0; text-align: center; color: var(--text-muted); }
+.form-status.is-error { color: var(--ember-hot); }
+.rsvp-thanks { text-align: center; background: var(--bg-card); border: 1px solid var(--border-strong); border-radius: var(--radius); padding: 1.75rem 1.25rem; }
+.rsvp-thanks h3 { margin: 0 0 0.4rem; color: var(--ember-hot); }
+.rsvp-thanks p { margin: 0; }
+[hidden] { display: none !important; }
+
+@media (max-width: 520px) {
+  .field-row { grid-template-columns: 1fr; gap: 0; }
+  .checks { grid-template-columns: 1fr; }
+  .rsvp-form { padding: 1.25rem 1rem; }
+  .choice span { min-width: 4.2rem; padding: 0.7rem 1rem; }
+}
+
+/* Checkbox rows inside the RSVP form (beats the generic label rule) */
+.rsvp-form .check { display: flex; align-items: flex-start; gap: 0.6rem; margin: 0; font-weight: 500; }
+.rsvp-form .check-opt { margin: 0 0 1.4rem; }
+.rsvp-form .check-soft { margin-top: 0.75rem; }
+.rsvp-form .choice { display: inline-block; margin: 0; font-weight: 600; }
+
+/* Where your gifts go */
+.gifts-go {
+  margin: 0 0 1.5rem;
+  padding: 1.4rem 1.4rem 1.2rem;
+  text-align: left;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+.gifts-go h2 { margin: 0 0 0.6rem; font-size: 1.35rem; color: var(--ember-hot); text-align: center; }
+.gifts-go p { margin: 0 0 0.8rem; line-height: 1.7; }
+.gifts-go p:last-child { margin-bottom: 0; }
+
+.rsvp-submit { font-family: inherit; }
+
+.rsvp-mail-note, .rsvp-mail-backup { margin: 0.75rem 0 0; line-height: 1.6; }
+.rsvp-mail-backup a { font-weight: 700; word-break: break-all; }
+.camp-type .choices { justify-content: flex-start; }
+.camp-type .choice span { min-width: 0; }
