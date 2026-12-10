@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Newsletter | Friendly Fire</title>
+  <meta name="description" content="Join the Friendly Fire newsletter. Monthly notes from the Dojo: new glass, fire shows and adventures. Starting January.">
+  <link rel="stylesheet" href="styles.css?v=7">
+  <link rel="icon" href="assets/img-001.png" type="image/png">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="logo" href="index.html">
+        <img class="logo-mark" src="assets/img-001.png" alt="" width="36" height="36">
+        Friendly <span class="fire">Fire</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+            <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li class="nav-item has-sub">
+          <button class="nav-sub-toggle" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="nav-glass">Glass</button>
+          <ul class="nav-sub" id="nav-glass">
+            <li><a href="available.html">Available Glass</a></li>
+            <li><a href="patrons.html">Patrons Only</a></li>
+            <li><a href="distributor.html">Distributor</a></li>
+          </ul>
+        </li>
+        <li><a href="photos.html">Photos</a></li>
+        <li><a href="performing.html">Performing</a></li>
+        <li><a href="/wedding/">Wedding</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="pax-dei.html">Pax Dei</a></li>
+        <li><a href="ren-fair.html">Ren Fair</a></li>
+        <li><a class="store-link" href="https://shop.spreadshirt.com/friendly-fire/" target="_blank" rel="noopener">Store</a></li>
+      </ul>
+    </div>
+  </header>
+  <main id="main">
+
+  <div class="page-hero newsletter-hero">
+    <div class="wrap">
+      <h1>Join the Friendly Fire <span class="accent">newsletter</span></h1>
+      <p class="newsletter-lead">Monthly notes from the Dojo: new glass, fire shows and adventures. Starting January. Prefer to DM us? That works too.</p>
+    </div>
+  </div>
+
+  <section class="section newsletter-section">
+    <div class="wrap">
+      <div class="newsletter-form" id="newsletter-form">
+        <script async data-uid="ad5eaf04ca" src="https://friendly-fire.kit.com/ad5eaf04ca/index.js"></script>
+        <noscript>
+          <a class="btn btn-primary" href="https://friendly-fire.kit.com/ad5eaf04ca">Sign up for the newsletter</a>
+        </noscript>
+      </div>
+      <div class="newsletter-fallback" id="newsletter-fallback" hidden>
+        <a class="btn btn-primary" href="https://friendly-fire.kit.com/ad5eaf04ca">Sign up for the newsletter</a>
+      </div>
+    </div>
+  </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <div class="footer-brand">FriendlyFire.Space</div>
+        <div class="footer-meta">
+          Contact: <a href="mailto:Burnthings@friendlyfire.space">Burnthings@friendlyfire.space</a><br>
+          Fire &middot; Glass &middot; Spaceship adventures
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="available.html">Available Glass</a>
+        <a href="patrons.html">Patrons Only</a>
+        <a href="ren-fair.html">Ren Fair</a>
+        <a href="performing.html">Performing</a>
+        <a href="/wedding/">Wedding</a>
+        <a href="youtube.html">YouTube</a>
+        <a href="photos.html">Photos</a>
+        <a href="distributor.html">Distributor</a>
+        <a class="active" href="newsletter.html" aria-current="page">Newsletter</a>
+        <a href="https://shop.spreadshirt.com/friendly-fire/" target="_blank" rel="noopener">Store</a>
+      </div>
+    </div>
+  </footer>
+  <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-label="Image preview">
+  <button type="button" class="lightbox-close" aria-label="Close">&times;</button>
+  <img src="" alt="">
+</div>
+  <script src="app.js?v=6"></script>
+  <script>
+    // If the Kit embed hasn't rendered its form after 8 seconds, show the sign-up page button.
+    setTimeout(function () {
+      var box = document.getElementById("newsletter-form");
+      if (!box || !box.querySelector("form")) {
+        var fb = document.getElementById("newsletter-fallback");
+        if (fb) fb.hidden = false;
+      }
+    }, 8000);
+  </script>
+</body>
+</html>

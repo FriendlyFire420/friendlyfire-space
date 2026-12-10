@@ -886,3 +886,24 @@ a:focus-visible, button:focus-visible {
   max-width: 34rem;
   color: var(--text-muted);
 }
+
+/* Newsletter sign-up page (Kit form embed) */
+.newsletter-hero .newsletter-lead { max-width: 44rem; font-size: 1.1rem; }
+.newsletter-section { padding-top: 1.5rem; }
+.newsletter-form {
+  max-width: 40rem;
+  margin: 0 auto;
+}
+.newsletter-form .formkit-form,
+.newsletter-form [data-uid] {
+  max-width: 100% !important;
+}
+/* The Kit form repeats our heading and intro; hide its copies so each shows once. */
+.newsletter-form .formkit-header,
+.newsletter-form .formkit-subheader { display: none !important; }
+.newsletter-fallback {
+  max-width: 40rem;
+  margin: 1.25rem auto 0;
+  text-align: center;
+}
+.newsletter-fallback[hidden] { display: none; }
