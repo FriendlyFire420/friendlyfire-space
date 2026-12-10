@@ -262,6 +262,19 @@ a:focus-visible, button:focus-visible {
   color: #fff7d6;
 }
 
+/* Hover bridge: invisible strip covering the gap between the Glass button and its
+   dropdown, so the pointer never leaves the dropdown on the way to an option. */
+@media (min-width: 1041px) {
+  .nav-sub::before {
+    content: "";
+    position: absolute;
+    left: -0.5rem;
+    right: -0.5rem;
+    bottom: 100%;
+    height: 0.75rem;
+  }
+}
+
 @media (max-width: 1040px) {
   .nav-toggle { display: grid; place-items: center; }
   .nav-links {
