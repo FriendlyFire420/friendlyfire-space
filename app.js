@@ -16,7 +16,7 @@
   }
 
   function isMobileNav() {
-    return window.matchMedia("(max-width: 1040px)").matches;
+    return window.matchMedia("(max-width: 1120px)").matches;
   }
 
   // Glass dropdown

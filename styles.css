@@ -264,7 +264,7 @@ a:focus-visible, button:focus-visible {
 
 /* Hover bridge: invisible strip covering the gap between the Glass button and its
    dropdown, so the pointer never leaves the dropdown on the way to an option. */
-@media (min-width: 1041px) {
+@media (min-width: 1121px) {
   .nav-sub::before {
     content: "";
     position: absolute;
@@ -275,7 +275,7 @@ a:focus-visible, button:focus-visible {
   }
 }
 
-@media (max-width: 1040px) {
+@media (max-width: 1120px) {
   .nav-toggle { display: grid; place-items: center; }
   .nav-links {
     display: none;
@@ -907,3 +907,31 @@ a:focus-visible, button:focus-visible {
   text-align: center;
 }
 .newsletter-fallback[hidden] { display: none; }
+
+/* Homepage newsletter band (right under the hero) */
+.newsletter-band-section { padding: 2rem 0 0; }
+.newsletter-band {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+  text-align: left;
+  background:
+    radial-gradient(ellipse 60% 120% at 0% 50%, rgba(255, 90, 20, 0.28), transparent 70%),
+    linear-gradient(135deg, rgba(255, 61, 0, 0.16), rgba(123, 77, 255, 0.14));
+  box-shadow: 0 0 30px rgba(255, 80, 0, 0.18);
+}
+.newsletter-band h2 {
+  font-size: clamp(1.25rem, 2.4vw, 1.7rem);
+  background: linear-gradient(90deg, var(--ember-hot), var(--text) 70%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.newsletter-band p { margin: 0; }
+.newsletter-band .btn { flex: 0 0 auto; padding: 0.85rem 1.8rem; font-size: 1rem; }
+@media (max-width: 640px) {
+  .newsletter-band { flex-direction: column; text-align: center; padding: 1.6rem 1.25rem; }
+  .newsletter-band .btn { width: 100%; }
+}
