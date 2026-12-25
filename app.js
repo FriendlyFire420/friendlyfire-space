@@ -16,7 +16,7 @@
   }
 
   function isMobileNav() {
-    return window.matchMedia("(max-width: 1120px)").matches;
+    return window.matchMedia("(max-width: 1180px)").matches;
   }
 
   // Glass dropdown
@@ -271,5 +271,68 @@
     if (e.key === "Escape") closeLb();
     else if (e.key === "ArrowLeft") show(index - 1);
     else if (e.key === "ArrowRight") show(index + 1);
+  });
+})();
+
+// Tiny QR button in the top bar -> large friendlyfire.space QR popup
+(function () {
+  const inner = document.querySelector(".site-header .nav-inner");
+  if (!inner || inner.querySelector(".qr-btn")) return;
+
+  const btn = document.createElement("button");
+  btn.type = "button";
+  btn.className = "qr-btn";
+  btn.setAttribute("aria-label", "Show friendlyfire.space QR code");
+  btn.setAttribute("title", "Scan to open friendlyfire.space");
+  btn.setAttribute("aria-haspopup", "dialog");
+  btn.setAttribute("aria-controls", "qr-modal");
+  btn.setAttribute("aria-expanded", "false");
+  btn.innerHTML =
+    '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor">' +
+    '<path d="M3 3h8v8H3V3zm2 2v4h4V5H5zm8-2h8v8h-8V3zm2 2v4h4V5h-4zM3 13h8v8H3v-8zm2 2v4h4v-4H5zm2-9h2v2H7V6zm0 10h2v2H7v-2z"/>' +
+    '<path d="M13 13h3v3h-3v-3zm5 0h3v2h-3v-2zm-5 5h2v3h-2v-3zm3 1h2v2h-2v-2zm3-2h2v4h-2v-4zm-3-1h2v1h-2v-1z"/>' +
+    "</svg>";
+  // Last in the bar: far right on desktop (after the links) and on mobile (after the menu button).
+  inner.appendChild(btn);
+
+  const modal = document.createElement("div");
+  modal.className = "qr-modal";
+  modal.id = "qr-modal";
+  modal.setAttribute("role", "dialog");
+  modal.setAttribute("aria-modal", "true");
+  modal.setAttribute("aria-hidden", "true");
+  modal.setAttribute("aria-label", "friendlyfire.space QR code");
+  modal.innerHTML =
+    '<div class="qr-card">' +
+    '<button type="button" class="qr-close" aria-label="Close">&times;</button>' +
+    '<img src="images/friendlyfire-qr.png" alt="QR code linking to https://friendlyfire.space" width="1480" height="1480" decoding="async">' +
+    '<p class="qr-label">friendlyfire.space</p>' +
+    "</div>";
+  document.body.appendChild(modal);
+
+  const closeBtn = modal.querySelector(".qr-close");
+  let prevOverflow = "";
+
+  function openQr() {
+    prevOverflow = document.body.style.overflow;
+    modal.classList.add("open");
+    modal.setAttribute("aria-hidden", "false");
+    btn.setAttribute("aria-expanded", "true");
+    document.body.style.overflow = "hidden";
+    closeBtn.focus();
+  }
+  function closeQr() {
+    if (!modal.classList.contains("open")) return;
+    modal.classList.remove("open");
+    modal.setAttribute("aria-hidden", "true");
+    btn.setAttribute("aria-expanded", "false");
+    document.body.style.overflow = prevOverflow;
+    btn.focus();
+  }
+  btn.addEventListener("click", openQr);
+  closeBtn.addEventListener("click", closeQr);
+  modal.addEventListener("click", (e) => { if (e.target === modal) closeQr(); });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && modal.classList.contains("open")) closeQr();
   });
 })();

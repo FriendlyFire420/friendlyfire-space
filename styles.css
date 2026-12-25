@@ -76,6 +76,7 @@ a:focus-visible, button:focus-visible {
   text-transform: uppercase;
   color: var(--text);
   display: flex; align-items: center; gap: 0.5rem;
+  flex-shrink: 0;
 }
 .logo span.fire {
   background: linear-gradient(135deg, var(--ember-hot), var(--flame));
@@ -264,7 +265,7 @@ a:focus-visible, button:focus-visible {
 
 /* Hover bridge: invisible strip covering the gap between the Glass button and its
    dropdown, so the pointer never leaves the dropdown on the way to an option. */
-@media (min-width: 1121px) {
+@media (min-width: 1181px) {
   .nav-sub::before {
     content: "";
     position: absolute;
@@ -275,7 +276,7 @@ a:focus-visible, button:focus-visible {
   }
 }
 
-@media (max-width: 1120px) {
+@media (max-width: 1180px) {
   .nav-toggle { display: grid; place-items: center; }
   .nav-links {
     display: none;
@@ -950,7 +951,7 @@ a:focus-visible, button:focus-visible {
 }
 .hero-wordmark img {
   display: block;
-  width: min(100%, 620px);
+  width: min(100% - 2rem, 780px);
   height: auto;
   margin: 0 auto;
   filter: drop-shadow(0 8px 28px rgba(0, 0, 0, 0.75));
@@ -1074,7 +1075,7 @@ a:focus-visible, button:focus-visible {
     grid-template-columns: 1fr;
   }
   .hero-wordmark img {
-    width: min(100%, 340px);
+    width: min(100% - 1rem, 380px);
   }
 }
 
@@ -1155,4 +1156,115 @@ a:focus-visible, button:focus-visible {
   max-width: 760px;
   margin-left: auto;
   margin-right: auto;
+}
+
+/* Tiny QR button in the top bar + large friendlyfire.space QR popup (rideshare passengers) */
+.qr-btn {
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  margin-left: auto;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 150, 60, 0.38);
+  background: rgba(255, 255, 255, 0.03);
+  color: #ffd9a8;
+  cursor: pointer;
+  box-shadow: inset 0 1px 0 rgba(255, 220, 160, 0.08), 0 0 12px rgba(255, 80, 0, 0.12);
+  transition: border-color 0.2s, box-shadow 0.2s, color 0.2s;
+}
+.qr-btn svg { width: 22px; height: 22px; display: block; }
+.qr-btn:hover,
+.qr-btn:focus-visible,
+.qr-btn[aria-expanded="true"] {
+  border-color: rgba(255, 170, 70, 0.8);
+  color: #fff7d6;
+  box-shadow: 0 0 16px rgba(255, 80, 0, 0.35);
+  outline: none;
+}
+@media (min-width: 1181px) {
+  .nav-links { margin-left: auto; }
+  .qr-btn { margin-left: 0.45rem; width: 38px; height: 38px; }
+}
+@media (max-width: 1180px) {
+  .nav-toggle { order: 3; }
+  .qr-btn { order: 2; margin-right: 0.45rem; }
+}
+
+.qr-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 500;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: rgba(3, 2, 6, 0.82);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+.qr-modal.open { display: flex; }
+.qr-card {
+  position: relative;
+  width: min(100%, 440px);
+  padding: 1.4rem 1.4rem 1.2rem;
+  border-radius: 22px;
+  background: #ffffff;
+  border: 1px solid rgba(255, 170, 80, 0.55);
+  box-shadow: 0 0 0 1px rgba(255, 120, 40, 0.25), 0 0 60px rgba(255, 90, 20, 0.35), 0 24px 60px rgba(0, 0, 0, 0.7);
+  text-align: center;
+  animation: qr-pop 0.18s ease-out;
+}
+@keyframes qr-pop {
+  from { transform: scale(0.94); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+.qr-card img {
+  display: block;
+  width: 340px;
+  max-width: 100%;
+  height: auto;
+  margin: 0.4rem auto 0;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  background: #fff;
+}
+.qr-label {
+  margin: 0.7rem 0 0.1rem;
+  font-size: 1.35rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: #141018;
+}
+.qr-close {
+  position: absolute;
+  top: 0.55rem;
+  right: 0.55rem;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  background: #f3f0ec;
+  color: #1a1410;
+  font-size: 1.6rem;
+  line-height: 1;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+}
+.qr-close:hover,
+.qr-close:focus-visible { background: #ffe3c4; outline: none; }
+@media (max-width: 600px) {
+  .qr-card {
+    width: calc(82vw + 2.2rem);
+    max-width: 100%;
+    padding: 1.1rem 1.1rem 1rem;
+  }
+  .qr-card img { width: 82vw; margin-top: 1.6rem; }
+  .qr-label { font-size: 1.2rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .qr-card { animation: none; }
 }
