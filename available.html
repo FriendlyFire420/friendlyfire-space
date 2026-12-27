@@ -496,6 +496,217 @@
       color: var(--sk-ivory);
       white-space: nowrap;
     }
+
+    /* === Dex local preview: 5 sales upgrades (Dec 27, 2026) === */
+    .sk-ship-note {
+      margin: 0.55rem 0 0;
+      text-align: center;
+      font-size: 0.76rem;
+      line-height: 1.5;
+      color: var(--sk-muted);
+    }
+    .sk-ship-note strong { color: var(--sk-brass-bright); font-weight: 600; }
+    .sk-media-label {
+      position: absolute;
+      bottom: 0.7rem;
+      left: 0.75rem;
+      z-index: 2;
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      background: rgba(11, 9, 8, 0.78);
+      border: 1px solid var(--sk-brass-dim);
+      color: var(--sk-brass-bright);
+      pointer-events: none;
+    }
+    .sk-size-badge {
+      position: absolute;
+      top: 0.85rem;
+      right: 0.85rem;
+      z-index: 2;
+      padding: 0.3rem 0.7rem;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      background: rgba(11, 9, 8, 0.82);
+      border: 1px solid rgba(201, 162, 94, 0.42);
+      color: var(--sk-ivory);
+    }
+    .sk-main-video {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      background: #000;
+      display: block;
+    }
+    .sk-main-video[hidden], .sk-main-img[hidden] { display: none; }
+    .sk-thumb { position: relative; }
+    .sk-thumb.has-tag, .sk-thumb.is-clip { width: 58px; height: 58px; flex-basis: 58px; }
+    .sk-thumb .sk-thumb-tag {
+      white-space: nowrap;
+      position: absolute;
+      left: 0; right: 0; bottom: 0;
+      font-size: 0.52rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      text-align: center;
+      padding: 1px 0;
+      background: rgba(11, 9, 8, 0.82);
+      color: var(--sk-brass-bright);
+      pointer-events: none;
+    }
+    .sk-thumb.is-clip .sk-thumb-play {
+      position: absolute;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      color: #fff;
+      font-size: 0.9rem;
+      text-shadow: 0 1px 4px rgba(0,0,0,0.8);
+      pointer-events: none;
+    }
+    .sk-lb-video {
+      max-width: min(92vw, 1080px);
+      max-height: 86vh;
+      border-radius: 10px;
+      border: 1px solid var(--sk-brass-dim);
+      box-shadow: 0 24px 80px rgba(0, 0, 0, 0.85);
+      background: #000;
+    }
+    .sk-lb-video[hidden], #sk-lb-img[hidden] { display: none; }
+    .sk-lb-strip {
+      position: fixed;
+      bottom: 3.6rem;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      gap: 0.45rem;
+      padding: 0.4rem;
+      border-radius: 12px;
+      background: rgba(20, 16, 13, 0.85);
+      border: 1px solid var(--sk-brass-line);
+      max-width: 90vw;
+      overflow-x: auto;
+    }
+    .sk-lb-strip[hidden] { display: none; }
+    .sk-lb-strip button {
+      appearance: none;
+      position: relative;
+      width: 54px;
+      height: 54px;
+      flex: 0 0 54px;
+      padding: 0;
+      border-radius: 7px;
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.14);
+      background: #090706;
+      cursor: pointer;
+      opacity: 0.65;
+    }
+    .sk-lb-strip button.is-active { opacity: 1; border-color: var(--sk-brass-bright); box-shadow: 0 0 0 1px var(--sk-brass); }
+    .sk-lb-strip img { width: 100%; height: 100%; object-fit: cover; border: 0; border-radius: 0; box-shadow: none; max-width: none; max-height: none; }
+    .sk-lb-strip .sk-thumb-tag { position: absolute; left: 0; right: 0; bottom: 0; font-size: 0.55rem; font-weight: 600; text-transform: uppercase; text-align: center; background: rgba(11,9,8,0.82); color: var(--sk-brass-bright); }
+
+    .sk-pill-sold { border-style: dashed; }
+
+    /* Sold Archive */
+    .sk-archive { padding: 0 0 3.6rem; }
+    .sk-archive-head { text-align: center; margin-bottom: 1.6rem; }
+    .sk-archive-head h2 { font-family: var(--sk-serif); font-weight: 600; font-size: clamp(1.9rem, 3.4vw, 2.6rem); margin: 0 0 0.5rem; color: var(--sk-ivory); }
+    .sk-archive-head h2 em { font-style: italic; color: var(--sk-brass-bright); font-weight: 500; }
+    .sk-archive-head p { max-width: 620px; margin: 0 auto; color: var(--sk-muted); font-size: 0.96rem; line-height: 1.6; }
+    .sk-archive-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.65rem; }
+    .sk-archive-grid .sk-card { opacity: 0.92; }
+    .sk-archive-grid .sk-main-img { filter: grayscale(40%) brightness(0.85); }
+    .sk-badge-sold-brass { background: rgba(34, 24, 14, 0.9); border-color: var(--sk-brass); color: var(--sk-brass-bright); }
+    .sk-archive-cta {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 100%; padding: 0.75rem 1.15rem; border-radius: 8px;
+      border: 1px solid var(--sk-brass); color: var(--sk-brass-bright);
+      font-size: 0.9rem; font-weight: 600; letter-spacing: 0.03em; text-align: center;
+      transition: all 0.2s ease;
+    }
+    .sk-archive-cta:hover { background: rgba(201, 162, 94, 0.12); color: var(--sk-ivory); }
+    @media (max-width: 1020px) { .sk-archive-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 640px) { .sk-archive-grid { grid-template-columns: 1fr; } }
+
+    /* Cross-sell + drop alerts */
+    .sk-cross {
+      display: flex; align-items: center; gap: 1.4rem;
+      margin: 0 0 3.2rem;
+      padding: 1.1rem 1.4rem;
+      border: 1px solid var(--sk-brass-dim);
+      border-radius: 14px;
+      background: linear-gradient(135deg, rgba(34, 24, 14, 0.85) 0%, rgba(17, 13, 11, 0.95) 100%);
+    }
+    .sk-cross img { width: 84px; height: 104px; object-fit: cover; object-position: center 45%; border-radius: 9px; border: 1px solid var(--sk-brass-dim); flex: 0 0 auto; }
+    .sk-cross-text { flex: 1; }
+    .sk-cross-text .sk-cat { margin-bottom: 0.2rem; }
+    .sk-cross h2 { font-family: var(--sk-serif); font-weight: 600; font-size: 1.6rem; margin: 0 0 0.25rem; color: var(--sk-ivory); }
+    .sk-cross p { margin: 0; color: #cabaa2; font-size: 0.92rem; line-height: 1.5; }
+    .sk-cross .sk-btn { width: auto; flex: 0 0 auto; padding-left: 1.4rem; padding-right: 1.4rem; }
+    .sk-btn-outline { border: 1px solid var(--sk-brass); color: var(--sk-brass-bright); background: transparent; }
+    .sk-btn-outline:hover { background: rgba(201, 162, 94, 0.12); color: var(--sk-ivory); }
+
+    .sk-alerts {
+      display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 1.8rem; align-items: center;
+      margin: 0 0 4.5rem;
+      padding: 1.8rem 2rem;
+      border: 1px solid var(--sk-brass-line);
+      border-radius: 16px;
+      background:
+        radial-gradient(ellipse 60% 80% at 0% 0%, rgba(201, 162, 94, 0.12), transparent 60%),
+        linear-gradient(180deg, #17120f 0%, #110d0b 100%);
+    }
+    .sk-alerts h2 { font-family: var(--sk-serif); font-weight: 600; font-size: clamp(1.8rem, 3vw, 2.3rem); margin: 0.2rem 0 0.5rem; color: var(--sk-ivory); }
+    .sk-alerts h2 em { font-style: italic; color: var(--sk-brass-bright); font-weight: 500; }
+    .sk-alerts p { margin: 0; color: var(--sk-muted); font-size: 0.94rem; line-height: 1.6; }
+    .sk-alerts .newsletter-form { max-width: none; margin: 0; }
+    .sk-alerts .newsletter-fallback { text-align: left; margin: 0.8rem 0 0; }
+    @media (max-width: 820px) {
+      .sk-alerts { grid-template-columns: 1fr; padding: 1.4rem 1.2rem; }
+      .sk-cross { flex-direction: column; text-align: center; }
+      .sk-cross .sk-btn { width: 100%; }
+    }
+
+    /* Kit form, restyled to the speakeasy palette (same form, same action) */
+    .sk-alerts .formkit-form { background: transparent !important; padding: 0 !important; border: 0 !important; }
+    .sk-alerts .formkit-powered-by-convertkit-container { justify-content: flex-start !important; }
+    .sk-alerts .formkit-background { display: none !important; }
+    .sk-alerts .formkit-fields { display: grid !important; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) auto; gap: 0.6rem; }
+    .sk-alerts .formkit-field { margin: 0 !important; }
+    .sk-alerts .formkit-input {
+      width: 100% !important; height: 48px !important;
+      background: rgba(11, 9, 8, 0.85) !important; color: var(--sk-ivory) !important;
+      border: 1px solid var(--sk-brass-dim) !important; border-radius: 8px !important;
+      font-family: var(--sk-sans) !important; font-size: 0.92rem !important; padding: 0 0.9rem !important;
+    }
+    .sk-alerts .formkit-input::placeholder { color: #9c8d77 !important; }
+    .sk-alerts .formkit-input:focus { outline: none !important; border-color: var(--sk-brass-bright) !important; box-shadow: 0 0 0 2px rgba(201,162,94,0.25) !important; }
+    .sk-alerts .formkit-submit {
+      height: 48px !important; padding: 0 1.4rem !important; margin: 0 !important;
+      background: linear-gradient(135deg, #d7b26d 0%, #b5893e 100%) !important; color: #140e08 !important;
+      border: 1px solid #eccf96 !important; border-radius: 8px !important;
+      font-family: var(--sk-sans) !important; font-weight: 600 !important; font-size: 0.9rem !important; letter-spacing: 0.04em;
+      cursor: pointer;
+    }
+    .sk-alerts .formkit-submit span { color: #140e08 !important; }
+    .sk-alerts .formkit-guarantee { color: var(--sk-muted) !important; text-align: left !important; margin-top: 0.6rem !important; }
+    .sk-alerts .formkit-powered-by-convertkit-container { text-align: left !important; opacity: 0.55; }
+    .sk-alerts .formkit-alert:empty { display: none !important; }
+    @media (max-width: 1100px) { .sk-alerts .formkit-fields { grid-template-columns: 1fr !important; } }
+
+    /* Lightbox: image, thumbnail strip and caption stacked so nothing overlaps */
+    .sk-lightbox { flex-direction: column; gap: 0.8rem; padding: 3.6rem 2rem 1.2rem; }
+    .sk-lightbox img, .sk-lb-video { max-height: 70vh; }
+    .sk-lb-strip { position: static; transform: none; }
+    .sk-lb-caption { position: static; transform: none; }
+    .sk-lb-strip .sk-thumb-tag { font-size: 0.5rem; letter-spacing: 0.02em; }
   </style>
 </head>
 <body class="speakeasy-page">
@@ -554,6 +765,7 @@
           <button type="button" class="sk-pill" data-filter="cups">Cups &amp; Chalices (8)</button>
           <button type="button" class="sk-pill" data-filter="pendants">Pendants (7)</button>
           <button type="button" class="sk-pill" data-filter="straws">Straws (1)</button>
+          <button type="button" class="sk-pill sk-pill-sold" data-filter="sold">Sold Archive (1)</button>
         </div>
       </div>
     </div>
@@ -563,12 +775,13 @@
       <article class="sk-card" id="blaster-with-leather-holster" data-group="headies" data-photos="[&quot;images/available/blaster-with-leather-holster-1.jpg&quot;,&quot;images/available/blaster-with-leather-holster-2.jpg&quot;,&quot;images/available/blaster-with-leather-holster-3.jpg&quot;]">
         <div class="sk-media">
           <span class="sk-badge">1 Available</span>
+          <span class="sk-media-label" aria-hidden="true">Main</span>
           <span class="sk-photo-count" aria-hidden="true">1 / 3</span>
           <button type="button" class="sk-stage" aria-label="Zoom photo of Blaster with Leather Holster">
             <img class="sk-main-img" src="images/available/blaster-with-leather-holster-1.jpg" alt="Blaster with Leather Holster" loading="lazy">
           </button>
         </div>
-        <div class="sk-thumbs" role="tablist" aria-label="More photos of Blaster with Leather Holster"><button type="button" class="sk-thumb is-active" data-src="images/available/blaster-with-leather-holster-1.jpg" data-idx="1" aria-label="View photo 1 of 3"><img src="images/available/blaster-with-leather-holster-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/blaster-with-leather-holster-2.jpg" data-idx="2" aria-label="View photo 2 of 3"><img src="images/available/blaster-with-leather-holster-2.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/blaster-with-leather-holster-3.jpg" data-idx="3" aria-label="View photo 3 of 3"><img src="images/available/blaster-with-leather-holster-3.jpg" alt="" loading="lazy"></button></div>
+        <div class="sk-thumbs" role="tablist" aria-label="More photos of Blaster with Leather Holster"><button type="button" class="sk-thumb is-active" data-src="images/available/blaster-with-leather-holster-1.jpg" data-idx="1" data-label="Main" aria-label="View photo 1 of 3"><img src="images/available/blaster-with-leather-holster-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/blaster-with-leather-holster-2.jpg" data-idx="2" aria-label="View photo 2 of 3"><img src="images/available/blaster-with-leather-holster-2.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/blaster-with-leather-holster-3.jpg" data-idx="3" aria-label="View photo 3 of 3"><img src="images/available/blaster-with-leather-holster-3.jpg" alt="" loading="lazy"></button></div>
         <div class="sk-body">
           <div class="sk-cat">Headies &amp; Collabs</div>
           <h2 class="sk-title">Blaster with Leather Holster</h2>
@@ -576,6 +789,7 @@
           <p class="sk-desc">Fumed borosilicate glass blaster sculpted with donut holes and a spike, paired with a custom black leather arm holster with straps and buckles.</p>
           <div class="sk-actions">
         <a class="sk-btn sk-btn-brass" href="https://square.link/u/cxlHDxzW" target="_blank" rel="noopener">Buy Now &mdash; $600</a>
+        <p class="sk-ship-note"><strong>$25 US shipping</strong><br>Packed carefully &middot; ships in 2&ndash;3 business days with tracking</p>
         <div class="sk-inquire">
           Questions? <a href="https://www.instagram.com/friendlyfireglass" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://www.facebook.com/friendlyfireglass" target="_blank" rel="noopener">Facebook</a>
         </div>
@@ -585,12 +799,13 @@
       <article class="sk-card" id="standlock-collab" data-group="headies" data-photos="[&quot;images/available/standlock-collab-dec17-1.jpg&quot;,&quot;images/available/standlock-collab-dec17-2.jpg&quot;,&quot;images/available/standlock-collab-1.jpg&quot;,&quot;images/available/standlock-collab-2.jpg&quot;,&quot;images/available/standlock-collab-3.jpg&quot;,&quot;images/available/standlock-collab-4.jpg&quot;]">
         <div class="sk-media">
           <span class="sk-badge sk-badge-one">One of a Kind</span>
+          <span class="sk-media-label" aria-hidden="true">Main</span>
           <span class="sk-photo-count" aria-hidden="true">1 / 6</span>
           <button type="button" class="sk-stage" aria-label="Zoom photo of Hug Life × Friendly Fire Standlock Collab">
             <img class="sk-main-img" src="images/available/standlock-collab-dec17-1.jpg" alt="Hug Life × Friendly Fire Standlock Collab" loading="lazy">
           </button>
         </div>
-        <div class="sk-thumbs" role="tablist" aria-label="More photos of Hug Life × Friendly Fire Standlock Collab"><button type="button" class="sk-thumb is-active" data-src="images/available/standlock-collab-dec17-1.jpg" data-idx="1" aria-label="View photo 1 of 6"><img src="images/available/standlock-collab-dec17-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/standlock-collab-dec17-2.jpg" data-idx="2" aria-label="View photo 2 of 6"><img src="images/available/standlock-collab-dec17-2.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/standlock-collab-1.jpg" data-idx="3" aria-label="View photo 3 of 6"><img src="images/available/standlock-collab-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/standlock-collab-2.jpg" data-idx="4" aria-label="View photo 4 of 6"><img src="images/available/standlock-collab-2.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/standlock-collab-3.jpg" data-idx="5" aria-label="View photo 5 of 6"><img src="images/available/standlock-collab-3.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/standlock-collab-4.jpg" data-idx="6" aria-label="View photo 6 of 6"><img src="images/available/standlock-collab-4.jpg" alt="" loading="lazy"></button></div>
+        <div class="sk-thumbs" role="tablist" aria-label="More photos of Hug Life × Friendly Fire Standlock Collab"><button type="button" class="sk-thumb is-active" data-src="images/available/standlock-collab-dec17-1.jpg" data-idx="1" data-label="Main" aria-label="View photo 1 of 6"><img src="images/available/standlock-collab-dec17-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/standlock-collab-dec17-2.jpg" data-idx="2" aria-label="View photo 2 of 6"><img src="images/available/standlock-collab-dec17-2.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/standlock-collab-1.jpg" data-idx="3" aria-label="View photo 3 of 6"><img src="images/available/standlock-collab-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/standlock-collab-2.jpg" data-idx="4" aria-label="View photo 4 of 6"><img src="images/available/standlock-collab-2.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/standlock-collab-3.jpg" data-idx="5" aria-label="View photo 5 of 6"><img src="images/available/standlock-collab-3.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/standlock-collab-4.jpg" data-idx="6" aria-label="View photo 6 of 6"><img src="images/available/standlock-collab-4.jpg" alt="" loading="lazy"></button></div>
         <div class="sk-body">
           <div class="sk-cat">Headies &amp; Collabs</div>
           <h2 class="sk-title">Hug Life × Friendly Fire Standlock Collab</h2>
@@ -598,6 +813,7 @@
           <p class="sk-desc">A three-artist collaboration: Hug Life Glass laid down the gold and silver fume, Cheetah sculpted the flower and petals, and Mason assembled it into his signature Standlock design.</p>
           <div class="sk-actions">
         <a class="sk-btn sk-btn-brass" href="https://square.link/u/oBuaJpem" target="_blank" rel="noopener">Buy Now &mdash; $500</a>
+        <p class="sk-ship-note"><strong>$25 US shipping</strong><br>Packed carefully &middot; ships in 2&ndash;3 business days with tracking</p>
         <div class="sk-inquire">
           Questions? <a href="https://www.instagram.com/friendlyfireglass" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://www.facebook.com/friendlyfireglass" target="_blank" rel="noopener">Facebook</a>
         </div>
@@ -620,6 +836,7 @@
           <p class="sk-desc">Blue zigzag borosilicate Standlock. The photo also shows the red/black zigzag Standlock (sold) and the Hug Life collab; the blue zigzag is the one for sale.</p>
           <div class="sk-actions">
         <a class="sk-btn sk-btn-brass" href="https://square.link/u/T0vG0Vy1" target="_blank" rel="noopener">Buy Now &mdash; $300</a>
+        <p class="sk-ship-note"><strong>$10 US shipping</strong><br>Packed carefully &middot; ships in 2&ndash;3 business days with tracking</p>
         <div class="sk-inquire">
           Questions? <a href="https://www.instagram.com/friendlyfireglass" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://www.facebook.com/friendlyfireglass" target="_blank" rel="noopener">Facebook</a>
         </div>
@@ -629,12 +846,13 @@
       <article class="sk-card" id="tentacle-spoon" data-group="spoons" data-photos="[&quot;images/available/tentacle-spoon-1.jpg&quot;,&quot;images/available/tentacle-spoon-2.jpg&quot;,&quot;images/available/tentacle-spoon-3.jpg&quot;,&quot;images/available/tentacle-spoon-4.jpg&quot;,&quot;images/available/tentacle-spoon-5.jpg&quot;,&quot;images/available/tentacle-spoon-6.jpg&quot;,&quot;images/available/tentacle-spoon-7.jpg&quot;]">
         <div class="sk-media">
           <span class="sk-badge">7 Available</span>
+          <span class="sk-media-label" aria-hidden="true">Main</span>
           <span class="sk-photo-count" aria-hidden="true">1 / 7</span>
           <button type="button" class="sk-stage" aria-label="Zoom photo of Tentacle Spoon">
             <img class="sk-main-img" src="images/available/tentacle-spoon-1.jpg" alt="Tentacle Spoon" loading="lazy">
           </button>
         </div>
-        <div class="sk-thumbs" role="tablist" aria-label="More photos of Tentacle Spoon"><button type="button" class="sk-thumb is-active" data-src="images/available/tentacle-spoon-1.jpg" data-idx="1" aria-label="View photo 1 of 7"><img src="images/available/tentacle-spoon-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/tentacle-spoon-2.jpg" data-idx="2" aria-label="View photo 2 of 7"><img src="images/available/tentacle-spoon-2.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/tentacle-spoon-3.jpg" data-idx="3" aria-label="View photo 3 of 7"><img src="images/available/tentacle-spoon-3.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/tentacle-spoon-4.jpg" data-idx="4" aria-label="View photo 4 of 7"><img src="images/available/tentacle-spoon-4.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/tentacle-spoon-5.jpg" data-idx="5" aria-label="View photo 5 of 7"><img src="images/available/tentacle-spoon-5.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/tentacle-spoon-6.jpg" data-idx="6" aria-label="View photo 6 of 7"><img src="images/available/tentacle-spoon-6.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/tentacle-spoon-7.jpg" data-idx="7" aria-label="View photo 7 of 7"><img src="images/available/tentacle-spoon-7.jpg" alt="" loading="lazy"></button></div>
+        <div class="sk-thumbs" role="tablist" aria-label="More photos of Tentacle Spoon"><button type="button" class="sk-thumb is-active" data-src="images/available/tentacle-spoon-1.jpg" data-idx="1" data-label="Main" aria-label="View photo 1 of 7"><img src="images/available/tentacle-spoon-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/tentacle-spoon-2.jpg" data-idx="2" aria-label="View photo 2 of 7"><img src="images/available/tentacle-spoon-2.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/tentacle-spoon-3.jpg" data-idx="3" aria-label="View photo 3 of 7"><img src="images/available/tentacle-spoon-3.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/tentacle-spoon-4.jpg" data-idx="4" aria-label="View photo 4 of 7"><img src="images/available/tentacle-spoon-4.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/tentacle-spoon-5.jpg" data-idx="5" aria-label="View photo 5 of 7"><img src="images/available/tentacle-spoon-5.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/tentacle-spoon-6.jpg" data-idx="6" aria-label="View photo 6 of 7"><img src="images/available/tentacle-spoon-6.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/tentacle-spoon-7.jpg" data-idx="7" aria-label="View photo 7 of 7"><img src="images/available/tentacle-spoon-7.jpg" alt="" loading="lazy"></button></div>
         <div class="sk-body">
           <div class="sk-cat">Spoons &amp; Chillums</div>
           <h2 class="sk-title">Tentacle Spoon</h2>
@@ -642,6 +860,7 @@
           <p class="sk-desc">Heavy hand-blown borosilicate tentacle and horned spoons with bold linework, sculpted spiral horns, and wig-wag or reversal endcaps. Tell us which piece you want at checkout.</p>
           <div class="sk-actions">
         <a class="sk-btn sk-btn-brass" href="https://square.link/u/SCHNLRVE" target="_blank" rel="noopener">Buy Now &mdash; $250</a>
+        <p class="sk-ship-note"><strong>$10 US shipping</strong><br>Packed carefully &middot; ships in 2&ndash;3 business days with tracking</p>
         <div class="sk-inquire">
           Questions? <a href="https://www.instagram.com/friendlyfireglass" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://www.facebook.com/friendlyfireglass" target="_blank" rel="noopener">Facebook</a>
         </div>
@@ -651,12 +870,13 @@
       <article class="sk-card" id="frit-spoon-with-hornceptions-and-wigwag-endcap" data-group="spoons" data-photos="[&quot;images/available/frit-spoon-with-hornceptions-and-wigwag-endcap-1.jpg&quot;,&quot;images/available/frit-spoon-with-hornceptions-and-wigwag-endcap-2.jpg&quot;,&quot;images/available/frit-spoon-with-hornceptions-and-wigwag-endcap-3.jpg&quot;]">
         <div class="sk-media">
           <span class="sk-badge sk-badge-one">One of a Kind</span>
+          <span class="sk-media-label" aria-hidden="true">Main</span>
           <span class="sk-photo-count" aria-hidden="true">1 / 3</span>
           <button type="button" class="sk-stage" aria-label="Zoom photo of Frit Spoon with Hornceptions &amp; Wigwag Endcap">
             <img class="sk-main-img" src="images/available/frit-spoon-with-hornceptions-and-wigwag-endcap-1.jpg" alt="Frit Spoon with Hornceptions &amp; Wigwag Endcap" loading="lazy">
           </button>
         </div>
-        <div class="sk-thumbs" role="tablist" aria-label="More photos of Frit Spoon with Hornceptions &amp; Wigwag Endcap"><button type="button" class="sk-thumb is-active" data-src="images/available/frit-spoon-with-hornceptions-and-wigwag-endcap-1.jpg" data-idx="1" aria-label="View photo 1 of 3"><img src="images/available/frit-spoon-with-hornceptions-and-wigwag-endcap-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/frit-spoon-with-hornceptions-and-wigwag-endcap-2.jpg" data-idx="2" aria-label="View photo 2 of 3"><img src="images/available/frit-spoon-with-hornceptions-and-wigwag-endcap-2.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/frit-spoon-with-hornceptions-and-wigwag-endcap-3.jpg" data-idx="3" aria-label="View photo 3 of 3"><img src="images/available/frit-spoon-with-hornceptions-and-wigwag-endcap-3.jpg" alt="" loading="lazy"></button></div>
+        <div class="sk-thumbs" role="tablist" aria-label="More photos of Frit Spoon with Hornceptions &amp; Wigwag Endcap"><button type="button" class="sk-thumb is-active" data-src="images/available/frit-spoon-with-hornceptions-and-wigwag-endcap-1.jpg" data-idx="1" data-label="Main" aria-label="View photo 1 of 3"><img src="images/available/frit-spoon-with-hornceptions-and-wigwag-endcap-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/frit-spoon-with-hornceptions-and-wigwag-endcap-2.jpg" data-idx="2" aria-label="View photo 2 of 3"><img src="images/available/frit-spoon-with-hornceptions-and-wigwag-endcap-2.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/frit-spoon-with-hornceptions-and-wigwag-endcap-3.jpg" data-idx="3" aria-label="View photo 3 of 3"><img src="images/available/frit-spoon-with-hornceptions-and-wigwag-endcap-3.jpg" alt="" loading="lazy"></button></div>
         <div class="sk-body">
           <div class="sk-cat">Spoons &amp; Chillums</div>
           <h2 class="sk-title">Frit Spoon with Hornceptions &amp; Wigwag Endcap</h2>
@@ -664,6 +884,7 @@
           <p class="sk-desc">One-of-a-kind amber and purple fumed frit spoon accented with curved hornceptions and a green, brown, and yellow wig-wag endcap.</p>
           <div class="sk-actions">
         <a class="sk-btn sk-btn-brass" href="https://square.link/u/Rhth604L" target="_blank" rel="noopener">Buy Now &mdash; $150</a>
+        <p class="sk-ship-note"><strong>$10 US shipping</strong><br>Packed carefully &middot; ships in 2&ndash;3 business days with tracking</p>
         <div class="sk-inquire">
           Questions? <a href="https://www.instagram.com/friendlyfireglass" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://www.facebook.com/friendlyfireglass" target="_blank" rel="noopener">Facebook</a>
         </div>
@@ -673,12 +894,13 @@
       <article class="sk-card" id="tentacleception-spoons" data-group="spoons" data-photos="[&quot;images/available/tentacleception-spoons-1.jpg&quot;,&quot;images/available/tentacleception-spoons-2.jpg&quot;]">
         <div class="sk-media">
           <span class="sk-badge">3 Available</span>
+          <span class="sk-media-label" aria-hidden="true">Main</span>
           <span class="sk-photo-count" aria-hidden="true">1 / 2</span>
           <button type="button" class="sk-stage" aria-label="Zoom photo of Tentacleception Spoons">
             <img class="sk-main-img" src="images/available/tentacleception-spoons-1.jpg" alt="Tentacleception Spoons" loading="lazy">
           </button>
         </div>
-        <div class="sk-thumbs" role="tablist" aria-label="More photos of Tentacleception Spoons"><button type="button" class="sk-thumb is-active" data-src="images/available/tentacleception-spoons-1.jpg" data-idx="1" aria-label="View photo 1 of 2"><img src="images/available/tentacleception-spoons-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/tentacleception-spoons-2.jpg" data-idx="2" aria-label="View photo 2 of 2"><img src="images/available/tentacleception-spoons-2.jpg" alt="" loading="lazy"></button></div>
+        <div class="sk-thumbs" role="tablist" aria-label="More photos of Tentacleception Spoons"><button type="button" class="sk-thumb is-active" data-src="images/available/tentacleception-spoons-1.jpg" data-idx="1" data-label="Main" aria-label="View photo 1 of 2"><img src="images/available/tentacleception-spoons-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/tentacleception-spoons-2.jpg" data-idx="2" aria-label="View photo 2 of 2"><img src="images/available/tentacleception-spoons-2.jpg" alt="" loading="lazy"></button></div>
         <div class="sk-body">
           <div class="sk-cat">Spoons &amp; Chillums</div>
           <h2 class="sk-title">Tentacleception Spoons</h2>
@@ -686,6 +908,7 @@
           <p class="sk-desc">Fumed and amber borosilicate spoons featuring sculpted curved Tentacleception horns. Tell us which one you prefer at checkout.</p>
           <div class="sk-actions">
         <a class="sk-btn sk-btn-brass" href="https://square.link/u/4oviGE7e" target="_blank" rel="noopener">Buy Now &mdash; $70</a>
+        <p class="sk-ship-note"><strong>$10 US shipping</strong><br>Packed carefully &middot; ships in 2&ndash;3 business days with tracking</p>
         <div class="sk-inquire">
           Questions? <a href="https://www.instagram.com/friendlyfireglass" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://www.facebook.com/friendlyfireglass" target="_blank" rel="noopener">Facebook</a>
         </div>
@@ -695,12 +918,13 @@
       <article class="sk-card" id="frit-spoon" data-group="spoons" data-photos="[&quot;images/available/frit-spoon-1.jpg&quot;,&quot;images/available/frit-spoon-2.jpg&quot;]">
         <div class="sk-media">
           <span class="sk-badge">2 Available</span>
+          <span class="sk-media-label" aria-hidden="true">Main</span>
           <span class="sk-photo-count" aria-hidden="true">1 / 2</span>
           <button type="button" class="sk-stage" aria-label="Zoom photo of Frit Spoon">
             <img class="sk-main-img" src="images/available/frit-spoon-1.jpg" alt="Frit Spoon" loading="lazy">
           </button>
         </div>
-        <div class="sk-thumbs" role="tablist" aria-label="More photos of Frit Spoon"><button type="button" class="sk-thumb is-active" data-src="images/available/frit-spoon-1.jpg" data-idx="1" aria-label="View photo 1 of 2"><img src="images/available/frit-spoon-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/frit-spoon-2.jpg" data-idx="2" aria-label="View photo 2 of 2"><img src="images/available/frit-spoon-2.jpg" alt="" loading="lazy"></button></div>
+        <div class="sk-thumbs" role="tablist" aria-label="More photos of Frit Spoon"><button type="button" class="sk-thumb is-active" data-src="images/available/frit-spoon-1.jpg" data-idx="1" data-label="Main" aria-label="View photo 1 of 2"><img src="images/available/frit-spoon-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/frit-spoon-2.jpg" data-idx="2" aria-label="View photo 2 of 2"><img src="images/available/frit-spoon-2.jpg" alt="" loading="lazy"></button></div>
         <div class="sk-body">
           <div class="sk-cat">Spoons &amp; Chillums</div>
           <h2 class="sk-title">Frit Spoon</h2>
@@ -708,6 +932,7 @@
           <p class="sk-desc">Hand-blown fumed frit borosilicate spoons with a warm golden-amber sheen. Tell us which piece you want at checkout.</p>
           <div class="sk-actions">
         <a class="sk-btn sk-btn-brass" href="https://square.link/u/hIGYvWcE" target="_blank" rel="noopener">Buy Now &mdash; $30</a>
+        <p class="sk-ship-note"><strong>$10 US shipping</strong><br>Packed carefully &middot; ships in 2&ndash;3 business days with tracking</p>
         <div class="sk-inquire">
           Questions? <a href="https://www.instagram.com/friendlyfireglass" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://www.facebook.com/friendlyfireglass" target="_blank" rel="noopener">Facebook</a>
         </div>
@@ -717,12 +942,13 @@
       <article class="sk-card" id="bowl-push-wrap-and-rake-chillum" data-group="spoons" data-photos="[&quot;images/available/bowl-push-wrap-and-rake-chillum-1.jpg&quot;,&quot;images/available/bowl-push-wrap-and-rake-chillum-2.jpg&quot;,&quot;images/available/bowl-push-wrap-and-rake-chillum-3.jpg&quot;]">
         <div class="sk-media">
           <span class="sk-badge">2 Available</span>
+          <span class="sk-media-label" aria-hidden="true">Main</span>
           <span class="sk-photo-count" aria-hidden="true">1 / 3</span>
           <button type="button" class="sk-stage" aria-label="Zoom photo of Bowl Push Wrap &amp; Rake Chillum">
             <img class="sk-main-img" src="images/available/bowl-push-wrap-and-rake-chillum-1.jpg" alt="Bowl Push Wrap &amp; Rake Chillum" loading="lazy">
           </button>
         </div>
-        <div class="sk-thumbs" role="tablist" aria-label="More photos of Bowl Push Wrap &amp; Rake Chillum"><button type="button" class="sk-thumb is-active" data-src="images/available/bowl-push-wrap-and-rake-chillum-1.jpg" data-idx="1" aria-label="View photo 1 of 3"><img src="images/available/bowl-push-wrap-and-rake-chillum-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/bowl-push-wrap-and-rake-chillum-2.jpg" data-idx="2" aria-label="View photo 2 of 3"><img src="images/available/bowl-push-wrap-and-rake-chillum-2.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/bowl-push-wrap-and-rake-chillum-3.jpg" data-idx="3" aria-label="View photo 3 of 3"><img src="images/available/bowl-push-wrap-and-rake-chillum-3.jpg" alt="" loading="lazy"></button></div>
+        <div class="sk-thumbs" role="tablist" aria-label="More photos of Bowl Push Wrap &amp; Rake Chillum"><button type="button" class="sk-thumb is-active" data-src="images/available/bowl-push-wrap-and-rake-chillum-1.jpg" data-idx="1" data-label="Main" aria-label="View photo 1 of 3"><img src="images/available/bowl-push-wrap-and-rake-chillum-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/bowl-push-wrap-and-rake-chillum-2.jpg" data-idx="2" aria-label="View photo 2 of 3"><img src="images/available/bowl-push-wrap-and-rake-chillum-2.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/bowl-push-wrap-and-rake-chillum-3.jpg" data-idx="3" aria-label="View photo 3 of 3"><img src="images/available/bowl-push-wrap-and-rake-chillum-3.jpg" alt="" loading="lazy"></button></div>
         <div class="sk-body">
           <div class="sk-cat">Spoons &amp; Chillums</div>
           <h2 class="sk-title">Bowl Push Wrap &amp; Rake Chillum</h2>
@@ -730,6 +956,7 @@
           <p class="sk-desc">Striped grey, white, and fumed borosilicate wrap-and-rake chillums finished with dark red accent dots.</p>
           <div class="sk-actions">
         <a class="sk-btn sk-btn-brass" href="https://square.link/u/93jhgaw8" target="_blank" rel="noopener">Buy Now &mdash; $30</a>
+        <p class="sk-ship-note"><strong>$10 US shipping</strong><br>Packed carefully &middot; ships in 2&ndash;3 business days with tracking</p>
         <div class="sk-inquire">
           Questions? <a href="https://www.instagram.com/friendlyfireglass" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://www.facebook.com/friendlyfireglass" target="_blank" rel="noopener">Facebook</a>
         </div>
@@ -739,12 +966,13 @@
       <article class="sk-card" id="mini-spoon" data-group="spoons" data-photos="[&quot;images/available/mini-spoon-1.jpg&quot;,&quot;images/available/mini-spoon-2.jpg&quot;,&quot;images/available/mini-spoon-3.jpg&quot;]">
         <div class="sk-media">
           <span class="sk-badge">7 Available</span>
+          <span class="sk-media-label" aria-hidden="true">Main</span>
           <span class="sk-photo-count" aria-hidden="true">1 / 3</span>
           <button type="button" class="sk-stage" aria-label="Zoom photo of Mini Spoon">
             <img class="sk-main-img" src="images/available/mini-spoon-1.jpg" alt="Mini Spoon" loading="lazy">
           </button>
         </div>
-        <div class="sk-thumbs" role="tablist" aria-label="More photos of Mini Spoon"><button type="button" class="sk-thumb is-active" data-src="images/available/mini-spoon-1.jpg" data-idx="1" aria-label="View photo 1 of 3"><img src="images/available/mini-spoon-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/mini-spoon-2.jpg" data-idx="2" aria-label="View photo 2 of 3"><img src="images/available/mini-spoon-2.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/mini-spoon-3.jpg" data-idx="3" aria-label="View photo 3 of 3"><img src="images/available/mini-spoon-3.jpg" alt="" loading="lazy"></button></div>
+        <div class="sk-thumbs" role="tablist" aria-label="More photos of Mini Spoon"><button type="button" class="sk-thumb is-active" data-src="images/available/mini-spoon-1.jpg" data-idx="1" data-label="Main" aria-label="View photo 1 of 3"><img src="images/available/mini-spoon-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/mini-spoon-2.jpg" data-idx="2" aria-label="View photo 2 of 3"><img src="images/available/mini-spoon-2.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/mini-spoon-3.jpg" data-idx="3" aria-label="View photo 3 of 3"><img src="images/available/mini-spoon-3.jpg" alt="" loading="lazy"></button></div>
         <div class="sk-body">
           <div class="sk-cat">Spoons &amp; Chillums</div>
           <h2 class="sk-title">Mini Spoon</h2>
@@ -752,6 +980,7 @@
           <p class="sk-desc">Compact hand-blown colored and fumed borosilicate mini spoons in red, clear/gold, deep blue, and amber tones. Tell us which color you want at checkout.</p>
           <div class="sk-actions">
         <a class="sk-btn sk-btn-brass" href="https://square.link/u/fxdVTxxC" target="_blank" rel="noopener">Buy Now &mdash; $20</a>
+        <p class="sk-ship-note"><strong>$10 US shipping</strong><br>Packed carefully &middot; ships in 2&ndash;3 business days with tracking</p>
         <div class="sk-inquire">
           Questions? <a href="https://www.instagram.com/friendlyfireglass" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://www.facebook.com/friendlyfireglass" target="_blank" rel="noopener">Facebook</a>
         </div>
@@ -761,12 +990,13 @@
       <article class="sk-card" id="6-wigwag-cup" data-group="cups" data-photos="[&quot;images/available/6-wigwag-cup-1.jpg&quot;,&quot;images/available/6-wigwag-cup-2.jpg&quot;]">
         <div class="sk-media">
           <span class="sk-badge sk-badge-one">One of a Kind</span>
+          <span class="sk-media-label" aria-hidden="true">Main</span>
           <span class="sk-photo-count" aria-hidden="true">1 / 2</span>
           <button type="button" class="sk-stage" aria-label="Zoom photo of 6-Wigwag Cup">
             <img class="sk-main-img" src="images/available/6-wigwag-cup-1.jpg" alt="6-Wigwag Cup" loading="lazy">
           </button>
         </div>
-        <div class="sk-thumbs" role="tablist" aria-label="More photos of 6-Wigwag Cup"><button type="button" class="sk-thumb is-active" data-src="images/available/6-wigwag-cup-1.jpg" data-idx="1" aria-label="View photo 1 of 2"><img src="images/available/6-wigwag-cup-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/6-wigwag-cup-2.jpg" data-idx="2" aria-label="View photo 2 of 2"><img src="images/available/6-wigwag-cup-2.jpg" alt="" loading="lazy"></button></div>
+        <div class="sk-thumbs" role="tablist" aria-label="More photos of 6-Wigwag Cup"><button type="button" class="sk-thumb is-active" data-src="images/available/6-wigwag-cup-1.jpg" data-idx="1" data-label="Main" aria-label="View photo 1 of 2"><img src="images/available/6-wigwag-cup-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/6-wigwag-cup-2.jpg" data-idx="2" aria-label="View photo 2 of 2"><img src="images/available/6-wigwag-cup-2.jpg" alt="" loading="lazy"></button></div>
         <div class="sk-body">
           <div class="sk-cat">Cups &amp; Chalices</div>
           <h2 class="sk-title">6-Wigwag Cup</h2>
@@ -774,6 +1004,7 @@
           <p class="sk-desc">Showpiece full-body borosilicate tumbler built from six stacked red-orange and deep navy wig-wag sections.</p>
           <div class="sk-actions">
         <a class="sk-btn sk-btn-brass" href="https://square.link/u/44dNyjHZ" target="_blank" rel="noopener">Buy Now &mdash; $300</a>
+        <p class="sk-ship-note"><strong>$10 US shipping</strong><br>Packed carefully &middot; ships in 2&ndash;3 business days with tracking</p>
         <div class="sk-inquire">
           Questions? <a href="https://www.instagram.com/friendlyfireglass" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://www.facebook.com/friendlyfireglass" target="_blank" rel="noopener">Facebook</a>
         </div>
@@ -783,12 +1014,13 @@
       <article class="sk-card" id="mason-mug" data-group="cups" data-photos="[&quot;images/available/mason-mug-1.jpg&quot;,&quot;images/available/mason-mug-2.jpg&quot;,&quot;images/available/mason-mug-3.jpg&quot;]">
         <div class="sk-media">
           <span class="sk-badge sk-badge-one">One of a Kind</span>
+          <span class="sk-media-label" aria-hidden="true">Main</span>
           <span class="sk-photo-count" aria-hidden="true">1 / 3</span>
           <button type="button" class="sk-stage" aria-label="Zoom photo of Mason Mug">
             <img class="sk-main-img" src="images/available/mason-mug-1.jpg" alt="Mason Mug" loading="lazy">
           </button>
         </div>
-        <div class="sk-thumbs" role="tablist" aria-label="More photos of Mason Mug"><button type="button" class="sk-thumb is-active" data-src="images/available/mason-mug-1.jpg" data-idx="1" aria-label="View photo 1 of 3"><img src="images/available/mason-mug-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/mason-mug-2.jpg" data-idx="2" aria-label="View photo 2 of 3"><img src="images/available/mason-mug-2.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/mason-mug-3.jpg" data-idx="3" aria-label="View photo 3 of 3"><img src="images/available/mason-mug-3.jpg" alt="" loading="lazy"></button></div>
+        <div class="sk-thumbs" role="tablist" aria-label="More photos of Mason Mug"><button type="button" class="sk-thumb is-active" data-src="images/available/mason-mug-1.jpg" data-idx="1" data-label="Main" aria-label="View photo 1 of 3"><img src="images/available/mason-mug-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/mason-mug-2.jpg" data-idx="2" aria-label="View photo 2 of 3"><img src="images/available/mason-mug-2.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/mason-mug-3.jpg" data-idx="3" aria-label="View photo 3 of 3"><img src="images/available/mason-mug-3.jpg" alt="" loading="lazy"></button></div>
         <div class="sk-body">
           <div class="sk-cat">Cups &amp; Chalices</div>
           <h2 class="sk-title">Mason Mug</h2>
@@ -796,6 +1028,7 @@
           <p class="sk-desc">One-of-a-kind earthy fumed borosilicate drinking mug finished with a bold, sculpted geometric handle.</p>
           <div class="sk-actions">
         <a class="sk-btn sk-btn-brass" href="https://square.link/u/hEIlcVJc" target="_blank" rel="noopener">Buy Now &mdash; $150</a>
+        <p class="sk-ship-note"><strong>$10 US shipping</strong><br>Packed carefully &middot; ships in 2&ndash;3 business days with tracking</p>
         <div class="sk-inquire">
           Questions? <a href="https://www.instagram.com/friendlyfireglass" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://www.facebook.com/friendlyfireglass" target="_blank" rel="noopener">Facebook</a>
         </div>
@@ -805,12 +1038,13 @@
       <article class="sk-card" id="3-footed-chalice" data-group="cups" data-photos="[&quot;images/available/3-footed-chalice-1.jpg&quot;,&quot;images/available/3-footed-chalice-2.jpg&quot;,&quot;images/available/3-footed-chalice-3.jpg&quot;]">
         <div class="sk-media">
           <span class="sk-badge sk-badge-one">One of a Kind</span>
+          <span class="sk-media-label" aria-hidden="true">Main</span>
           <span class="sk-photo-count" aria-hidden="true">1 / 3</span>
           <button type="button" class="sk-stage" aria-label="Zoom photo of 3-Footed Chalice">
             <img class="sk-main-img" src="images/available/3-footed-chalice-1.jpg" alt="3-Footed Chalice" loading="lazy">
           </button>
         </div>
-        <div class="sk-thumbs" role="tablist" aria-label="More photos of 3-Footed Chalice"><button type="button" class="sk-thumb is-active" data-src="images/available/3-footed-chalice-1.jpg" data-idx="1" aria-label="View photo 1 of 3"><img src="images/available/3-footed-chalice-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/3-footed-chalice-2.jpg" data-idx="2" aria-label="View photo 2 of 3"><img src="images/available/3-footed-chalice-2.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/3-footed-chalice-3.jpg" data-idx="3" aria-label="View photo 3 of 3"><img src="images/available/3-footed-chalice-3.jpg" alt="" loading="lazy"></button></div>
+        <div class="sk-thumbs" role="tablist" aria-label="More photos of 3-Footed Chalice"><button type="button" class="sk-thumb is-active" data-src="images/available/3-footed-chalice-1.jpg" data-idx="1" data-label="Main" aria-label="View photo 1 of 3"><img src="images/available/3-footed-chalice-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/3-footed-chalice-2.jpg" data-idx="2" aria-label="View photo 2 of 3"><img src="images/available/3-footed-chalice-2.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/3-footed-chalice-3.jpg" data-idx="3" aria-label="View photo 3 of 3"><img src="images/available/3-footed-chalice-3.jpg" alt="" loading="lazy"></button></div>
         <div class="sk-body">
           <div class="sk-cat">Cups &amp; Chalices</div>
           <h2 class="sk-title">3-Footed Chalice</h2>
@@ -818,6 +1052,7 @@
           <p class="sk-desc">One-of-a-kind green, amber, and white banded borosilicate chalice resting on three hand-sculpted glass feet.</p>
           <div class="sk-actions">
         <a class="sk-btn sk-btn-brass" href="https://square.link/u/DIJfndl8" target="_blank" rel="noopener">Buy Now &mdash; $150</a>
+        <p class="sk-ship-note"><strong>$10 US shipping</strong><br>Packed carefully &middot; ships in 2&ndash;3 business days with tracking</p>
         <div class="sk-inquire">
           Questions? <a href="https://www.instagram.com/friendlyfireglass" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://www.facebook.com/friendlyfireglass" target="_blank" rel="noopener">Facebook</a>
         </div>
@@ -827,12 +1062,13 @@
       <article class="sk-card" id="spiral-footed-chalice" data-group="cups" data-photos="[&quot;images/available/spiral-footed-chalice-1.jpg&quot;,&quot;images/available/spiral-footed-chalice-2.jpg&quot;]">
         <div class="sk-media">
           <span class="sk-badge sk-badge-one">One of a Kind</span>
+          <span class="sk-media-label" aria-hidden="true">Main</span>
           <span class="sk-photo-count" aria-hidden="true">1 / 2</span>
           <button type="button" class="sk-stage" aria-label="Zoom photo of Spiral-Footed Chalice">
             <img class="sk-main-img" src="images/available/spiral-footed-chalice-1.jpg" alt="Spiral-Footed Chalice" loading="lazy">
           </button>
         </div>
-        <div class="sk-thumbs" role="tablist" aria-label="More photos of Spiral-Footed Chalice"><button type="button" class="sk-thumb is-active" data-src="images/available/spiral-footed-chalice-1.jpg" data-idx="1" aria-label="View photo 1 of 2"><img src="images/available/spiral-footed-chalice-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/spiral-footed-chalice-2.jpg" data-idx="2" aria-label="View photo 2 of 2"><img src="images/available/spiral-footed-chalice-2.jpg" alt="" loading="lazy"></button></div>
+        <div class="sk-thumbs" role="tablist" aria-label="More photos of Spiral-Footed Chalice"><button type="button" class="sk-thumb is-active" data-src="images/available/spiral-footed-chalice-1.jpg" data-idx="1" data-label="Main" aria-label="View photo 1 of 2"><img src="images/available/spiral-footed-chalice-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/spiral-footed-chalice-2.jpg" data-idx="2" aria-label="View photo 2 of 2"><img src="images/available/spiral-footed-chalice-2.jpg" alt="" loading="lazy"></button></div>
         <div class="sk-body">
           <div class="sk-cat">Cups &amp; Chalices</div>
           <h2 class="sk-title">Spiral-Footed Chalice</h2>
@@ -840,6 +1076,7 @@
           <p class="sk-desc">One-of-a-kind warm amber-fumed borosilicate chalice poised on two curled spiral glass feet.</p>
           <div class="sk-actions">
         <a class="sk-btn sk-btn-brass" href="https://square.link/u/B2Te91QZ" target="_blank" rel="noopener">Buy Now &mdash; $150</a>
+        <p class="sk-ship-note"><strong>$10 US shipping</strong><br>Packed carefully &middot; ships in 2&ndash;3 business days with tracking</p>
         <div class="sk-inquire">
           Questions? <a href="https://www.instagram.com/friendlyfireglass" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://www.facebook.com/friendlyfireglass" target="_blank" rel="noopener">Facebook</a>
         </div>
@@ -849,12 +1086,13 @@
       <article class="sk-card" id="frit-cup-with-wigwag-triple-bitch-window" data-group="cups" data-photos="[&quot;images/available/frit-cup-with-wigwag-triple-bitch-window-1.jpg&quot;,&quot;images/available/frit-cup-with-wigwag-triple-bitch-window-2.jpg&quot;]">
         <div class="sk-media">
           <span class="sk-badge sk-badge-one">One of a Kind</span>
+          <span class="sk-media-label" aria-hidden="true">Main</span>
           <span class="sk-photo-count" aria-hidden="true">1 / 2</span>
           <button type="button" class="sk-stage" aria-label="Zoom photo of Frit Cup with Wigwag &amp; Triple Bitch Window">
             <img class="sk-main-img" src="images/available/frit-cup-with-wigwag-triple-bitch-window-1.jpg" alt="Frit Cup with Wigwag &amp; Triple Bitch Window" loading="lazy">
           </button>
         </div>
-        <div class="sk-thumbs" role="tablist" aria-label="More photos of Frit Cup with Wigwag &amp; Triple Bitch Window"><button type="button" class="sk-thumb is-active" data-src="images/available/frit-cup-with-wigwag-triple-bitch-window-1.jpg" data-idx="1" aria-label="View photo 1 of 2"><img src="images/available/frit-cup-with-wigwag-triple-bitch-window-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/frit-cup-with-wigwag-triple-bitch-window-2.jpg" data-idx="2" aria-label="View photo 2 of 2"><img src="images/available/frit-cup-with-wigwag-triple-bitch-window-2.jpg" alt="" loading="lazy"></button></div>
+        <div class="sk-thumbs" role="tablist" aria-label="More photos of Frit Cup with Wigwag &amp; Triple Bitch Window"><button type="button" class="sk-thumb is-active" data-src="images/available/frit-cup-with-wigwag-triple-bitch-window-1.jpg" data-idx="1" data-label="Main" aria-label="View photo 1 of 2"><img src="images/available/frit-cup-with-wigwag-triple-bitch-window-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/frit-cup-with-wigwag-triple-bitch-window-2.jpg" data-idx="2" aria-label="View photo 2 of 2"><img src="images/available/frit-cup-with-wigwag-triple-bitch-window-2.jpg" alt="" loading="lazy"></button></div>
         <div class="sk-body">
           <div class="sk-cat">Cups &amp; Chalices</div>
           <h2 class="sk-title">Frit Cup with Wigwag &amp; Triple Bitch Window</h2>
@@ -862,6 +1100,7 @@
           <p class="sk-desc">One-of-a-kind golden-fumed frit tumbler ringed with an orange-red wig-wag band and a fiery triple-swirl window at the base.</p>
           <div class="sk-actions">
         <a class="sk-btn sk-btn-brass" href="https://square.link/u/K5VVI5Xf" target="_blank" rel="noopener">Buy Now &mdash; $150</a>
+        <p class="sk-ship-note"><strong>$10 US shipping</strong><br>Packed carefully &middot; ships in 2&ndash;3 business days with tracking</p>
         <div class="sk-inquire">
           Questions? <a href="https://www.instagram.com/friendlyfireglass" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://www.facebook.com/friendlyfireglass" target="_blank" rel="noopener">Facebook</a>
         </div>
@@ -871,12 +1110,13 @@
       <article class="sk-card" id="large-frit-cup" data-group="cups" data-photos="[&quot;images/available/large-frit-cup-1.jpg&quot;,&quot;images/available/large-frit-cup-2.jpg&quot;]">
         <div class="sk-media">
           <span class="sk-badge sk-badge-one">One of a Kind</span>
+          <span class="sk-media-label" aria-hidden="true">Main</span>
           <span class="sk-photo-count" aria-hidden="true">1 / 2</span>
           <button type="button" class="sk-stage" aria-label="Zoom photo of Large Frit Cup">
             <img class="sk-main-img" src="images/available/large-frit-cup-1.jpg" alt="Large Frit Cup" loading="lazy">
           </button>
         </div>
-        <div class="sk-thumbs" role="tablist" aria-label="More photos of Large Frit Cup"><button type="button" class="sk-thumb is-active" data-src="images/available/large-frit-cup-1.jpg" data-idx="1" aria-label="View photo 1 of 2"><img src="images/available/large-frit-cup-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/large-frit-cup-2.jpg" data-idx="2" aria-label="View photo 2 of 2"><img src="images/available/large-frit-cup-2.jpg" alt="" loading="lazy"></button></div>
+        <div class="sk-thumbs" role="tablist" aria-label="More photos of Large Frit Cup"><button type="button" class="sk-thumb is-active" data-src="images/available/large-frit-cup-1.jpg" data-idx="1" data-label="Main" aria-label="View photo 1 of 2"><img src="images/available/large-frit-cup-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/large-frit-cup-2.jpg" data-idx="2" aria-label="View photo 2 of 2"><img src="images/available/large-frit-cup-2.jpg" alt="" loading="lazy"></button></div>
         <div class="sk-body">
           <div class="sk-cat">Cups &amp; Chalices</div>
           <h2 class="sk-title">Large Frit Cup</h2>
@@ -884,6 +1124,7 @@
           <p class="sk-desc">One-of-a-kind tall borosilicate tumbler in deep burgundy, maroon, and warm amber-striped frit.</p>
           <div class="sk-actions">
         <a class="sk-btn sk-btn-brass" href="https://square.link/u/r7PXh6Dj" target="_blank" rel="noopener">Buy Now &mdash; $100</a>
+        <p class="sk-ship-note"><strong>$10 US shipping</strong><br>Packed carefully &middot; ships in 2&ndash;3 business days with tracking</p>
         <div class="sk-inquire">
           Questions? <a href="https://www.instagram.com/friendlyfireglass" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://www.facebook.com/friendlyfireglass" target="_blank" rel="noopener">Facebook</a>
         </div>
@@ -906,6 +1147,7 @@
           <p class="sk-desc">One-of-a-kind yellow-fumed frit tumbler wrapped in a wide double teal-and-navy wig-wag band.</p>
           <div class="sk-actions">
         <a class="sk-btn sk-btn-brass" href="https://square.link/u/10AD4PB7" target="_blank" rel="noopener">Buy Now &mdash; $100</a>
+        <p class="sk-ship-note"><strong>$10 US shipping</strong><br>Packed carefully &middot; ships in 2&ndash;3 business days with tracking</p>
         <div class="sk-inquire">
           Questions? <a href="https://www.instagram.com/friendlyfireglass" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://www.facebook.com/friendlyfireglass" target="_blank" rel="noopener">Facebook</a>
         </div>
@@ -915,12 +1157,13 @@
       <article class="sk-card" id="frit-cup-with-wigwag" data-group="cups" data-photos="[&quot;images/available/frit-cup-with-wigwag-1.jpg&quot;,&quot;images/available/frit-cup-with-wigwag-2.jpg&quot;]">
         <div class="sk-media">
           <span class="sk-badge sk-badge-one">One of a Kind</span>
+          <span class="sk-media-label" aria-hidden="true">Main</span>
           <span class="sk-photo-count" aria-hidden="true">1 / 2</span>
           <button type="button" class="sk-stage" aria-label="Zoom photo of Frit Cup with Wigwag">
             <img class="sk-main-img" src="images/available/frit-cup-with-wigwag-1.jpg" alt="Frit Cup with Wigwag" loading="lazy">
           </button>
         </div>
-        <div class="sk-thumbs" role="tablist" aria-label="More photos of Frit Cup with Wigwag"><button type="button" class="sk-thumb is-active" data-src="images/available/frit-cup-with-wigwag-1.jpg" data-idx="1" aria-label="View photo 1 of 2"><img src="images/available/frit-cup-with-wigwag-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/frit-cup-with-wigwag-2.jpg" data-idx="2" aria-label="View photo 2 of 2"><img src="images/available/frit-cup-with-wigwag-2.jpg" alt="" loading="lazy"></button></div>
+        <div class="sk-thumbs" role="tablist" aria-label="More photos of Frit Cup with Wigwag"><button type="button" class="sk-thumb is-active" data-src="images/available/frit-cup-with-wigwag-1.jpg" data-idx="1" data-label="Main" aria-label="View photo 1 of 2"><img src="images/available/frit-cup-with-wigwag-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/frit-cup-with-wigwag-2.jpg" data-idx="2" aria-label="View photo 2 of 2"><img src="images/available/frit-cup-with-wigwag-2.jpg" alt="" loading="lazy"></button></div>
         <div class="sk-body">
           <div class="sk-cat">Cups &amp; Chalices</div>
           <h2 class="sk-title">Frit Cup with Wigwag</h2>
@@ -928,6 +1171,7 @@
           <p class="sk-desc">One-of-a-kind slender golden-fumed frit tumbler accented with a crisp navy and white wig-wag band.</p>
           <div class="sk-actions">
         <a class="sk-btn sk-btn-brass" href="https://square.link/u/apV1HAU4" target="_blank" rel="noopener">Buy Now &mdash; $75</a>
+        <p class="sk-ship-note"><strong>$10 US shipping</strong><br>Packed carefully &middot; ships in 2&ndash;3 business days with tracking</p>
         <div class="sk-inquire">
           Questions? <a href="https://www.instagram.com/friendlyfireglass" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://www.facebook.com/friendlyfireglass" target="_blank" rel="noopener">Facebook</a>
         </div>
@@ -937,12 +1181,13 @@
       <article class="sk-card" id="cyclops-octo-pendants" data-group="pendants" data-photos="[&quot;images/available/cyclops-octo-pendants-dec17-1.jpg&quot;,&quot;images/available/cyclops-octo-pendants-dec17-2.jpg&quot;,&quot;images/available/cyclops-octo-pendants-1.jpg&quot;]">
         <div class="sk-media">
           <span class="sk-badge sk-badge-one">One of a Kind</span>
+          <span class="sk-media-label" aria-hidden="true">Main</span>
           <span class="sk-photo-count" aria-hidden="true">1 / 3</span>
           <button type="button" class="sk-stage" aria-label="Zoom photo of Cyclops Octo Pendant">
             <img class="sk-main-img" src="images/available/cyclops-octo-pendants-dec17-1.jpg" alt="Cyclops Octo Pendant" loading="lazy">
           </button>
         </div>
-        <div class="sk-thumbs" role="tablist" aria-label="More photos of Cyclops Octo Pendant"><button type="button" class="sk-thumb is-active" data-src="images/available/cyclops-octo-pendants-dec17-1.jpg" data-idx="1" aria-label="View photo 1 of 3"><img src="images/available/cyclops-octo-pendants-dec17-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/cyclops-octo-pendants-dec17-2.jpg" data-idx="2" aria-label="View photo 2 of 3"><img src="images/available/cyclops-octo-pendants-dec17-2.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/cyclops-octo-pendants-1.jpg" data-idx="3" aria-label="View photo 3 of 3"><img src="images/available/cyclops-octo-pendants-1.jpg" alt="" loading="lazy"></button></div>
+        <div class="sk-thumbs" role="tablist" aria-label="More photos of Cyclops Octo Pendant"><button type="button" class="sk-thumb is-active" data-src="images/available/cyclops-octo-pendants-dec17-1.jpg" data-idx="1" data-label="Main" aria-label="View photo 1 of 3"><img src="images/available/cyclops-octo-pendants-dec17-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/cyclops-octo-pendants-dec17-2.jpg" data-idx="2" aria-label="View photo 2 of 3"><img src="images/available/cyclops-octo-pendants-dec17-2.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/cyclops-octo-pendants-1.jpg" data-idx="3" aria-label="View photo 3 of 3"><img src="images/available/cyclops-octo-pendants-1.jpg" alt="" loading="lazy"></button></div>
         <div class="sk-body">
           <div class="sk-cat">Pendants</div>
           <h2 class="sk-title">Cyclops Octo Pendant</h2>
@@ -950,6 +1195,7 @@
           <p class="sk-desc">One-of-a-kind lampworked one-eyed cyclops octopus pendant in amber-brown with a blue-spotted crown, ready to wear on cord.</p>
           <div class="sk-actions">
         <a class="sk-btn sk-btn-brass" href="https://square.link/u/nnGERh8X" target="_blank" rel="noopener">Buy Now &mdash; $120</a>
+        <p class="sk-ship-note"><strong>$10 US shipping</strong><br>Packed carefully &middot; ships in 2&ndash;3 business days with tracking</p>
         <div class="sk-inquire">
           Questions? <a href="https://www.instagram.com/friendlyfireglass" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://www.facebook.com/friendlyfireglass" target="_blank" rel="noopener">Facebook</a>
         </div>
@@ -959,12 +1205,13 @@
       <article class="sk-card" id="octo-pendants" data-group="pendants" data-photos="[&quot;images/available/octo-pendants-dec17-1.jpg&quot;,&quot;images/available/octo-pendants-dec17-2.jpg&quot;,&quot;images/available/octo-pendants-dec17-3.jpg&quot;,&quot;images/available/octo-pendants-1.jpg&quot;,&quot;images/available/octo-pendants-2.jpg&quot;,&quot;images/available/octo-pendants-3.jpg&quot;]">
         <div class="sk-media">
           <span class="sk-badge">7 Available</span>
+          <span class="sk-media-label" aria-hidden="true">Main</span>
           <span class="sk-photo-count" aria-hidden="true">1 / 6</span>
           <button type="button" class="sk-stage" aria-label="Zoom photo of Octo Pendant">
             <img class="sk-main-img" src="images/available/octo-pendants-dec17-1.jpg" alt="Octo Pendant" loading="lazy">
           </button>
         </div>
-        <div class="sk-thumbs" role="tablist" aria-label="More photos of Octo Pendant"><button type="button" class="sk-thumb is-active" data-src="images/available/octo-pendants-dec17-1.jpg" data-idx="1" aria-label="View photo 1 of 6"><img src="images/available/octo-pendants-dec17-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/octo-pendants-dec17-2.jpg" data-idx="2" aria-label="View photo 2 of 6"><img src="images/available/octo-pendants-dec17-2.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/octo-pendants-dec17-3.jpg" data-idx="3" aria-label="View photo 3 of 6"><img src="images/available/octo-pendants-dec17-3.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/octo-pendants-1.jpg" data-idx="4" aria-label="View photo 4 of 6"><img src="images/available/octo-pendants-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/octo-pendants-2.jpg" data-idx="5" aria-label="View photo 5 of 6"><img src="images/available/octo-pendants-2.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/octo-pendants-3.jpg" data-idx="6" aria-label="View photo 6 of 6"><img src="images/available/octo-pendants-3.jpg" alt="" loading="lazy"></button></div>
+        <div class="sk-thumbs" role="tablist" aria-label="More photos of Octo Pendant"><button type="button" class="sk-thumb is-active" data-src="images/available/octo-pendants-dec17-1.jpg" data-idx="1" data-label="Main" aria-label="View photo 1 of 6"><img src="images/available/octo-pendants-dec17-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/octo-pendants-dec17-2.jpg" data-idx="2" aria-label="View photo 2 of 6"><img src="images/available/octo-pendants-dec17-2.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/octo-pendants-dec17-3.jpg" data-idx="3" aria-label="View photo 3 of 6"><img src="images/available/octo-pendants-dec17-3.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/octo-pendants-1.jpg" data-idx="4" aria-label="View photo 4 of 6"><img src="images/available/octo-pendants-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/octo-pendants-2.jpg" data-idx="5" aria-label="View photo 5 of 6"><img src="images/available/octo-pendants-2.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/octo-pendants-3.jpg" data-idx="6" aria-label="View photo 6 of 6"><img src="images/available/octo-pendants-3.jpg" alt="" loading="lazy"></button></div>
         <div class="sk-body">
           <div class="sk-cat">Pendants</div>
           <h2 class="sk-title">Octo Pendant</h2>
@@ -972,6 +1219,7 @@
           <p class="sk-desc">Sculpted lampworked borosilicate octopus pendants in deep red, obsidian, teal, and cobalt colorways. Tell us which color you want at checkout.</p>
           <div class="sk-actions">
         <a class="sk-btn sk-btn-brass" href="https://square.link/u/XwF0hbdG" target="_blank" rel="noopener">Buy Now &mdash; $100</a>
+        <p class="sk-ship-note"><strong>$10 US shipping</strong><br>Packed carefully &middot; ships in 2&ndash;3 business days with tracking</p>
         <div class="sk-inquire">
           Questions? <a href="https://www.instagram.com/friendlyfireglass" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://www.facebook.com/friendlyfireglass" target="_blank" rel="noopener">Facebook</a>
         </div>
@@ -981,12 +1229,13 @@
       <article class="sk-card" id="filicello-pendant" data-group="pendants" data-photos="[&quot;images/available/filicello-pendant-1.jpg&quot;,&quot;images/available/filicello-pendant-2.jpg&quot;,&quot;images/available/filicello-pendant-3.jpg&quot;]">
         <div class="sk-media">
           <span class="sk-badge">3 Available</span>
+          <span class="sk-media-label" aria-hidden="true">Main</span>
           <span class="sk-photo-count" aria-hidden="true">1 / 3</span>
           <button type="button" class="sk-stage" aria-label="Zoom photo of Filicello Pendant">
             <img class="sk-main-img" src="images/available/filicello-pendant-1.jpg" alt="Filicello Pendant" loading="lazy">
           </button>
         </div>
-        <div class="sk-thumbs" role="tablist" aria-label="More photos of Filicello Pendant"><button type="button" class="sk-thumb is-active" data-src="images/available/filicello-pendant-1.jpg" data-idx="1" aria-label="View photo 1 of 3"><img src="images/available/filicello-pendant-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/filicello-pendant-2.jpg" data-idx="2" aria-label="View photo 2 of 3"><img src="images/available/filicello-pendant-2.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/filicello-pendant-3.jpg" data-idx="3" aria-label="View photo 3 of 3"><img src="images/available/filicello-pendant-3.jpg" alt="" loading="lazy"></button></div>
+        <div class="sk-thumbs" role="tablist" aria-label="More photos of Filicello Pendant"><button type="button" class="sk-thumb is-active" data-src="images/available/filicello-pendant-1.jpg" data-idx="1" data-label="Main" aria-label="View photo 1 of 3"><img src="images/available/filicello-pendant-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/filicello-pendant-2.jpg" data-idx="2" aria-label="View photo 2 of 3"><img src="images/available/filicello-pendant-2.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/filicello-pendant-3.jpg" data-idx="3" aria-label="View photo 3 of 3"><img src="images/available/filicello-pendant-3.jpg" alt="" loading="lazy"></button></div>
         <div class="sk-body">
           <div class="sk-cat">Pendants</div>
           <h2 class="sk-title">Filicello Pendant</h2>
@@ -994,6 +1243,7 @@
           <p class="sk-desc">Intricate hand-blown borosilicate filicello vortex and dot-mosaic disc pendants on cord. Tell us which colorway you want at checkout.</p>
           <div class="sk-actions">
         <a class="sk-btn sk-btn-brass" href="https://square.link/u/QYi0tuPR" target="_blank" rel="noopener">Buy Now &mdash; $60</a>
+        <p class="sk-ship-note"><strong>$10 US shipping</strong><br>Packed carefully &middot; ships in 2&ndash;3 business days with tracking</p>
         <div class="sk-inquire">
           Questions? <a href="https://www.instagram.com/friendlyfireglass" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://www.facebook.com/friendlyfireglass" target="_blank" rel="noopener">Facebook</a>
         </div>
@@ -1003,12 +1253,13 @@
       <article class="sk-card" id="double-mushroom-pendants" data-group="pendants" data-photos="[&quot;images/available/double-mushroom-pendants-dec17-1.jpg&quot;,&quot;images/available/double-mushroom-pendants-dec17-2.jpg&quot;,&quot;images/available/double-mushroom-pendants-dec17-3.jpg&quot;,&quot;images/available/double-mushroom-pendants-dec17-4.jpg&quot;,&quot;images/available/double-mushroom-pendants-1.jpg&quot;]">
         <div class="sk-media">
           <span class="sk-badge">33 Available</span>
+          <span class="sk-media-label" aria-hidden="true">Main</span>
           <span class="sk-photo-count" aria-hidden="true">1 / 5</span>
           <button type="button" class="sk-stage" aria-label="Zoom photo of Double Mushroom Pendant">
             <img class="sk-main-img" src="images/available/double-mushroom-pendants-dec17-1.jpg" alt="Double Mushroom Pendant" loading="lazy">
           </button>
         </div>
-        <div class="sk-thumbs" role="tablist" aria-label="More photos of Double Mushroom Pendant"><button type="button" class="sk-thumb is-active" data-src="images/available/double-mushroom-pendants-dec17-1.jpg" data-idx="1" aria-label="View photo 1 of 5"><img src="images/available/double-mushroom-pendants-dec17-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/double-mushroom-pendants-dec17-2.jpg" data-idx="2" aria-label="View photo 2 of 5"><img src="images/available/double-mushroom-pendants-dec17-2.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/double-mushroom-pendants-dec17-3.jpg" data-idx="3" aria-label="View photo 3 of 5"><img src="images/available/double-mushroom-pendants-dec17-3.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/double-mushroom-pendants-dec17-4.jpg" data-idx="4" aria-label="View photo 4 of 5"><img src="images/available/double-mushroom-pendants-dec17-4.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/double-mushroom-pendants-1.jpg" data-idx="5" aria-label="View photo 5 of 5"><img src="images/available/double-mushroom-pendants-1.jpg" alt="" loading="lazy"></button></div>
+        <div class="sk-thumbs" role="tablist" aria-label="More photos of Double Mushroom Pendant"><button type="button" class="sk-thumb is-active" data-src="images/available/double-mushroom-pendants-dec17-1.jpg" data-idx="1" data-label="Main" aria-label="View photo 1 of 5"><img src="images/available/double-mushroom-pendants-dec17-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/double-mushroom-pendants-dec17-2.jpg" data-idx="2" aria-label="View photo 2 of 5"><img src="images/available/double-mushroom-pendants-dec17-2.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/double-mushroom-pendants-dec17-3.jpg" data-idx="3" aria-label="View photo 3 of 5"><img src="images/available/double-mushroom-pendants-dec17-3.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/double-mushroom-pendants-dec17-4.jpg" data-idx="4" aria-label="View photo 4 of 5"><img src="images/available/double-mushroom-pendants-dec17-4.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/double-mushroom-pendants-1.jpg" data-idx="5" aria-label="View photo 5 of 5"><img src="images/available/double-mushroom-pendants-1.jpg" alt="" loading="lazy"></button></div>
         <div class="sk-body">
           <div class="sk-cat">Pendants</div>
           <h2 class="sk-title">Double Mushroom Pendant</h2>
@@ -1016,6 +1267,7 @@
           <p class="sk-desc">Signature Friendly Fire lampworked double mushroom pendants in a wide spectrum of blues, greens, reds, purples, and golds. Tell us which color you want at checkout.</p>
           <div class="sk-actions">
         <a class="sk-btn sk-btn-brass" href="https://square.link/u/L5jHVcFg" target="_blank" rel="noopener">Buy Now &mdash; $50</a>
+        <p class="sk-ship-note"><strong>$10 US shipping</strong><br>Packed carefully &middot; ships in 2&ndash;3 business days with tracking</p>
         <div class="sk-inquire">
           Questions? <a href="https://www.instagram.com/friendlyfireglass" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://www.facebook.com/friendlyfireglass" target="_blank" rel="noopener">Facebook</a>
         </div>
@@ -1025,12 +1277,13 @@
       <article class="sk-card" id="third-eye-pendant" data-group="pendants" data-photos="[&quot;images/available/third-eye-pendant-1.jpg&quot;,&quot;images/available/third-eye-pendant-2.jpg&quot;,&quot;images/available/third-eye-pendant-3.jpg&quot;,&quot;images/available/third-eye-pendant-4.jpg&quot;]">
         <div class="sk-media">
           <span class="sk-badge">10 Available</span>
+          <span class="sk-media-label" aria-hidden="true">Main</span>
           <span class="sk-photo-count" aria-hidden="true">1 / 4</span>
           <button type="button" class="sk-stage" aria-label="Zoom photo of Third Eye Pendant">
             <img class="sk-main-img" src="images/available/third-eye-pendant-1.jpg" alt="Third Eye Pendant" loading="lazy">
           </button>
         </div>
-        <div class="sk-thumbs" role="tablist" aria-label="More photos of Third Eye Pendant"><button type="button" class="sk-thumb is-active" data-src="images/available/third-eye-pendant-1.jpg" data-idx="1" aria-label="View photo 1 of 4"><img src="images/available/third-eye-pendant-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/third-eye-pendant-2.jpg" data-idx="2" aria-label="View photo 2 of 4"><img src="images/available/third-eye-pendant-2.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/third-eye-pendant-3.jpg" data-idx="3" aria-label="View photo 3 of 4"><img src="images/available/third-eye-pendant-3.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/third-eye-pendant-4.jpg" data-idx="4" aria-label="View photo 4 of 4"><img src="images/available/third-eye-pendant-4.jpg" alt="" loading="lazy"></button></div>
+        <div class="sk-thumbs" role="tablist" aria-label="More photos of Third Eye Pendant"><button type="button" class="sk-thumb is-active" data-src="images/available/third-eye-pendant-1.jpg" data-idx="1" data-label="Main" aria-label="View photo 1 of 4"><img src="images/available/third-eye-pendant-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/third-eye-pendant-2.jpg" data-idx="2" aria-label="View photo 2 of 4"><img src="images/available/third-eye-pendant-2.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/third-eye-pendant-3.jpg" data-idx="3" aria-label="View photo 3 of 4"><img src="images/available/third-eye-pendant-3.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/third-eye-pendant-4.jpg" data-idx="4" aria-label="View photo 4 of 4"><img src="images/available/third-eye-pendant-4.jpg" alt="" loading="lazy"></button></div>
         <div class="sk-body">
           <div class="sk-cat">Pendants</div>
           <h2 class="sk-title">Third Eye Pendant</h2>
@@ -1038,6 +1291,7 @@
           <p class="sk-desc">Sculpted borosilicate third eye pendants in obsidian, cobalt, lime, mauve, and pearl finishes. Tell us which color you want at checkout.</p>
           <div class="sk-actions">
         <a class="sk-btn sk-btn-brass" href="https://square.link/u/ryfRQO0H" target="_blank" rel="noopener">Buy Now &mdash; $40</a>
+        <p class="sk-ship-note"><strong>$10 US shipping</strong><br>Packed carefully &middot; ships in 2&ndash;3 business days with tracking</p>
         <div class="sk-inquire">
           Questions? <a href="https://www.instagram.com/friendlyfireglass" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://www.facebook.com/friendlyfireglass" target="_blank" rel="noopener">Facebook</a>
         </div>
@@ -1047,12 +1301,13 @@
       <article class="sk-card" id="wig-wag-pendant" data-group="pendants" data-photos="[&quot;images/available/wig-wag-pendant-1.jpg&quot;,&quot;images/available/wig-wag-pendant-2.jpg&quot;,&quot;images/available/wig-wag-pendant-3.jpg&quot;]">
         <div class="sk-media">
           <span class="sk-badge">3 Available</span>
+          <span class="sk-media-label" aria-hidden="true">Main</span>
           <span class="sk-photo-count" aria-hidden="true">1 / 3</span>
           <button type="button" class="sk-stage" aria-label="Zoom photo of Wig-Wag Pendant">
             <img class="sk-main-img" src="images/available/wig-wag-pendant-1.jpg" alt="Wig-Wag Pendant" loading="lazy">
           </button>
         </div>
-        <div class="sk-thumbs" role="tablist" aria-label="More photos of Wig-Wag Pendant"><button type="button" class="sk-thumb is-active" data-src="images/available/wig-wag-pendant-1.jpg" data-idx="1" aria-label="View photo 1 of 3"><img src="images/available/wig-wag-pendant-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/wig-wag-pendant-2.jpg" data-idx="2" aria-label="View photo 2 of 3"><img src="images/available/wig-wag-pendant-2.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/wig-wag-pendant-3.jpg" data-idx="3" aria-label="View photo 3 of 3"><img src="images/available/wig-wag-pendant-3.jpg" alt="" loading="lazy"></button></div>
+        <div class="sk-thumbs" role="tablist" aria-label="More photos of Wig-Wag Pendant"><button type="button" class="sk-thumb is-active" data-src="images/available/wig-wag-pendant-1.jpg" data-idx="1" data-label="Main" aria-label="View photo 1 of 3"><img src="images/available/wig-wag-pendant-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/wig-wag-pendant-2.jpg" data-idx="2" aria-label="View photo 2 of 3"><img src="images/available/wig-wag-pendant-2.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/wig-wag-pendant-3.jpg" data-idx="3" aria-label="View photo 3 of 3"><img src="images/available/wig-wag-pendant-3.jpg" alt="" loading="lazy"></button></div>
         <div class="sk-body">
           <div class="sk-cat">Pendants</div>
           <h2 class="sk-title">Wig-Wag Pendant</h2>
@@ -1060,6 +1315,7 @@
           <p class="sk-desc">Hand-blown borosilicate wig-wag spiral disc pendants on cord in teal, red, and midnight colorways. Tell us which one you want at checkout.</p>
           <div class="sk-actions">
         <a class="sk-btn sk-btn-brass" href="https://square.link/u/vQWOvDXV" target="_blank" rel="noopener">Buy Now &mdash; $40</a>
+        <p class="sk-ship-note"><strong>$10 US shipping</strong><br>Packed carefully &middot; ships in 2&ndash;3 business days with tracking</p>
         <div class="sk-inquire">
           Questions? <a href="https://www.instagram.com/friendlyfireglass" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://www.facebook.com/friendlyfireglass" target="_blank" rel="noopener">Facebook</a>
         </div>
@@ -1069,12 +1325,13 @@
       <article class="sk-card" id="lady-pendant" data-group="pendants" data-photos="[&quot;images/available/lady-pendant-1.jpg&quot;,&quot;images/available/lady-pendant-2.jpg&quot;,&quot;images/available/lady-pendant-3.jpg&quot;,&quot;images/available/lady-pendant-4.jpg&quot;]">
         <div class="sk-media">
           <span class="sk-badge">4 Available</span>
+          <span class="sk-media-label" aria-hidden="true">Main</span>
           <span class="sk-photo-count" aria-hidden="true">1 / 4</span>
           <button type="button" class="sk-stage" aria-label="Zoom photo of Lady Pendant">
             <img class="sk-main-img" src="images/available/lady-pendant-1.jpg" alt="Lady Pendant" loading="lazy">
           </button>
         </div>
-        <div class="sk-thumbs" role="tablist" aria-label="More photos of Lady Pendant"><button type="button" class="sk-thumb is-active" data-src="images/available/lady-pendant-1.jpg" data-idx="1" aria-label="View photo 1 of 4"><img src="images/available/lady-pendant-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/lady-pendant-2.jpg" data-idx="2" aria-label="View photo 2 of 4"><img src="images/available/lady-pendant-2.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/lady-pendant-3.jpg" data-idx="3" aria-label="View photo 3 of 4"><img src="images/available/lady-pendant-3.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/lady-pendant-4.jpg" data-idx="4" aria-label="View photo 4 of 4"><img src="images/available/lady-pendant-4.jpg" alt="" loading="lazy"></button></div>
+        <div class="sk-thumbs" role="tablist" aria-label="More photos of Lady Pendant"><button type="button" class="sk-thumb is-active" data-src="images/available/lady-pendant-1.jpg" data-idx="1" data-label="Main" aria-label="View photo 1 of 4"><img src="images/available/lady-pendant-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/lady-pendant-2.jpg" data-idx="2" aria-label="View photo 2 of 4"><img src="images/available/lady-pendant-2.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/lady-pendant-3.jpg" data-idx="3" aria-label="View photo 3 of 4"><img src="images/available/lady-pendant-3.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/lady-pendant-4.jpg" data-idx="4" aria-label="View photo 4 of 4"><img src="images/available/lady-pendant-4.jpg" alt="" loading="lazy"></button></div>
         <div class="sk-body">
           <div class="sk-cat">Pendants</div>
           <h2 class="sk-title">Lady Pendant</h2>
@@ -1082,6 +1339,7 @@
           <p class="sk-desc">Sculptural hand-blown borosilicate torso pendants in seafoam green, deep ruby, and cobalt-purple fume. Tell us which color you want at checkout.</p>
           <div class="sk-actions">
         <a class="sk-btn sk-btn-brass" href="https://square.link/u/SS4vzvly" target="_blank" rel="noopener">Buy Now &mdash; $40</a>
+        <p class="sk-ship-note"><strong>$10 US shipping</strong><br>Packed carefully &middot; ships in 2&ndash;3 business days with tracking</p>
         <div class="sk-inquire">
           Questions? <a href="https://www.instagram.com/friendlyfireglass" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://www.facebook.com/friendlyfireglass" target="_blank" rel="noopener">Facebook</a>
         </div>
@@ -1091,12 +1349,13 @@
       <article class="sk-card" id="octo-straw" data-group="straws" data-photos="[&quot;images/available/octo-straw-dec17-1.jpg&quot;,&quot;images/available/octo-straw-dec17-2.jpg&quot;,&quot;images/available/octo-straw-dec17-3.jpg&quot;,&quot;images/available/octo-straw-1.jpg&quot;]">
         <div class="sk-media">
           <span class="sk-badge">37 Available</span>
+          <span class="sk-media-label" aria-hidden="true">Main</span>
           <span class="sk-photo-count" aria-hidden="true">1 / 4</span>
           <button type="button" class="sk-stage" aria-label="Zoom photo of Octo Straw">
             <img class="sk-main-img" src="images/available/octo-straw-dec17-1.jpg" alt="Octo Straw" loading="lazy">
           </button>
         </div>
-        <div class="sk-thumbs" role="tablist" aria-label="More photos of Octo Straw"><button type="button" class="sk-thumb is-active" data-src="images/available/octo-straw-dec17-1.jpg" data-idx="1" aria-label="View photo 1 of 4"><img src="images/available/octo-straw-dec17-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/octo-straw-dec17-2.jpg" data-idx="2" aria-label="View photo 2 of 4"><img src="images/available/octo-straw-dec17-2.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/octo-straw-dec17-3.jpg" data-idx="3" aria-label="View photo 3 of 4"><img src="images/available/octo-straw-dec17-3.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/octo-straw-1.jpg" data-idx="4" aria-label="View photo 4 of 4"><img src="images/available/octo-straw-1.jpg" alt="" loading="lazy"></button></div>
+        <div class="sk-thumbs" role="tablist" aria-label="More photos of Octo Straw"><button type="button" class="sk-thumb is-active" data-src="images/available/octo-straw-dec17-1.jpg" data-idx="1" data-label="Main" aria-label="View photo 1 of 4"><img src="images/available/octo-straw-dec17-1.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/octo-straw-dec17-2.jpg" data-idx="2" aria-label="View photo 2 of 4"><img src="images/available/octo-straw-dec17-2.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/octo-straw-dec17-3.jpg" data-idx="3" aria-label="View photo 3 of 4"><img src="images/available/octo-straw-dec17-3.jpg" alt="" loading="lazy"></button><button type="button" class="sk-thumb" data-src="images/available/octo-straw-1.jpg" data-idx="4" aria-label="View photo 4 of 4"><img src="images/available/octo-straw-1.jpg" alt="" loading="lazy"></button></div>
         <div class="sk-body">
           <div class="sk-cat">Straws</div>
           <h2 class="sk-title">Octo Straw</h2>
@@ -1104,12 +1363,72 @@
           <p class="sk-desc">Reusable borosilicate drinking straws crowned with a hand-sculpted glass octopus in black, white, teal, amber, olive, red, and mottled blues. Tell us your color preference at checkout.</p>
           <div class="sk-actions">
         <a class="sk-btn sk-btn-brass" href="https://square.link/u/ypn1zX4y" target="_blank" rel="noopener">Buy Now &mdash; $40</a>
+        <p class="sk-ship-note"><strong>$10 US shipping</strong><br>Packed carefully &middot; ships in 2&ndash;3 business days with tracking</p>
         <div class="sk-inquire">
           Questions? <a href="https://www.instagram.com/friendlyfireglass" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://www.facebook.com/friendlyfireglass" target="_blank" rel="noopener">Facebook</a>
         </div>
       </div>
         </div>
       </article>
+      </div>
+    </section>
+
+    <section class="sk-wrap sk-archive" id="sold-archive" aria-labelledby="sold-archive-title">
+      <div class="sk-archive-head">
+        <div class="sk-eyebrow">Sold Archive</div>
+        <h2 id="sold-archive-title">Pieces that found a <em>home</em></h2>
+        <p>Glass from our torch that has already sold. Every piece is one of a kind, and we're always happy to talk about a custom piece.</p>
+      </div>
+      <div class="sk-archive-grid">
+      <article class="sk-card is-sold" id="octo-shot-glasses" data-group="sold" data-photos="[&quot;images/available/octo-shot-glasses-1.jpg&quot;]">
+        <div class="sk-media">
+          <span class="sk-badge sk-badge-sold-brass">Sold</span>
+          <button type="button" class="sk-stage" aria-label="Zoom photo of Octo Shot Glass">
+            <img class="sk-main-img" src="images/available/octo-shot-glasses-1.jpg" alt="Yellow and green honeycomb-texture glass shot glasses, each with a small sculpted octopus on the side" loading="lazy">
+          </button>
+        </div>
+        <div class="sk-body">
+          <div class="sk-cat">Cups &amp; Chalices</div>
+          <h2 class="sk-title">Octo Shot Glass</h2>
+          <p class="sk-desc">Yellow-green honeycomb-texture shot glasses, each with a little sculpted octopus hanging on the side.</p>
+          <div class="sk-actions">
+            <a class="sk-archive-cta" href="mailto:Burnthings@friendlyfire.space?subject=Custom%20glass%20piece">Sold &mdash; ask about a custom piece</a>
+          </div>
+        </div>
+      </article>
+      </div>
+    </section>
+
+    <section class="sk-wrap" aria-label="Octopus Tee">
+      <div class="sk-cross">
+        <img src="images/merch/octopus-tee-worn.jpg" alt="Mason wearing the black Friendly Fire Octopus Tee" loading="lazy" width="84" height="104">
+        <div class="sk-cross-text">
+          <div class="sk-cat">The Merch Room</div>
+          <h2>Pair your glass with Cheetah's Octopus Tee</h2>
+          <p>$40 + $5 shipping &middot; sizes S&ndash;4XL &middot; pre-order open now</p>
+        </div>
+        <a class="sk-btn sk-btn-brass" href="merch.html">View Merch &rarr;</a>
+      </div>
+    </section>
+
+    <section class="sk-wrap" aria-labelledby="drop-alerts-title">
+      <div class="sk-alerts">
+        <div>
+          <div class="sk-eyebrow">Drop alerts</div>
+          <h2 id="drop-alerts-title">Get <em>Drop Alerts</em></h2>
+          <p>Join the Friendly Fire newsletter to hear first when new one-of-a-kind glass comes off the torch. Monthly notes from the Dojo, starting January.</p>
+        </div>
+        <div>
+          <div class="newsletter-form" id="newsletter-form">
+            <script async data-uid="ad5eaf04ca" src="https://friendly-fire.kit.com/ad5eaf04ca/index.js"></script>
+            <noscript>
+              <a class="btn btn-primary" href="https://friendly-fire.kit.com/ad5eaf04ca">Sign up for the newsletter</a>
+            </noscript>
+          </div>
+          <div class="newsletter-fallback" id="newsletter-fallback" hidden>
+            <a class="sk-btn sk-btn-outline" href="newsletter.html">Sign up for drop alerts</a>
+          </div>
+        </div>
       </div>
     </section>
   </main>
@@ -1145,69 +1464,220 @@
     <button type="button" class="sk-lb-nav sk-lb-prev" aria-label="Previous photo">&#8249;</button>
     <img id="sk-lb-img" src="" alt="">
     <button type="button" class="sk-lb-nav sk-lb-next" aria-label="Next photo">&#8250;</button>
+    <video id="sk-lb-video" class="sk-lb-video" controls playsinline hidden></video>
+    <div id="sk-lb-strip" class="sk-lb-strip" hidden></div>
     <div id="sk-lb-caption" class="sk-lb-caption"></div>
   </div>
 
   <script src="app.js?v=8"></script>
   <script>
     (function () {
-      // Category filter pills
+      // ---- Media model -------------------------------------------------
+      // Each card's media list is built from data-photos (existing photos; the
+      // first is "Main"). Optional fields add labeled slots only when present:
+      //   data-detail-photos='["...jpg"]'  -> "Close-up" thumb(s)
+      //   data-scale-photo="...jpg"        -> "In hand" thumb
+      //   data-clip-url="...mp4|.webm"     -> "Clip" thumb with a play pill
+      //   data-height-in="4.5"             -> "~4.5\" tall" badge
+      // Cards without those fields look exactly as before (no empty slots).
+      function parseList(v) {
+        if (!v) return [];
+        try { var a = JSON.parse(v); return Array.isArray(a) ? a : [String(a)]; } catch (e) { return [v]; }
+      }
+      function mediaFor(card) {
+        var items = [];
+        var photos = parseList(card.getAttribute('data-photos'));
+        var labels = parseList(card.getAttribute('data-photo-labels'));
+        photos.forEach(function (src, i) {
+          items.push({ src: src, type: 'image', label: labels[i] || (i === 0 ? 'Main' : 'View ' + (i + 1)) });
+        });
+        parseList(card.getAttribute('data-detail-photos')).forEach(function (src) {
+          items.push({ src: src, type: 'image', label: 'Close-up' });
+        });
+        var scale = card.getAttribute('data-scale-photo');
+        if (scale) items.push({ src: scale, type: 'image', label: 'In hand' });
+        var clip = card.getAttribute('data-clip-url');
+        if (clip) items.push({ src: clip, type: 'video', label: 'Clip', poster: card.getAttribute('data-clip-poster') || (photos[0] || '') });
+        if (!items.length) {
+          var img = card.querySelector('.sk-main-img');
+          if (img) items.push({ src: img.getAttribute('src'), type: 'image', label: 'Main' });
+        }
+        return items;
+      }
+      function isVideo(src) { return /\.(mp4|webm|mov)(\?|$)/i.test(src || ''); }
+
+      var cards = Array.prototype.slice.call(document.querySelectorAll('.sk-card'));
+      var grid = document.getElementById('sk-grid');
+      var archive = document.getElementById('sold-archive');
+
+      // ---- Optional height badge + optional extra media slots ----------
+      cards.forEach(function (card) {
+        var media = card.querySelector('.sk-media');
+        var h = card.getAttribute('data-height-in');
+        if (media && h) {
+          var b = document.createElement('span');
+          b.className = 'sk-size-badge';
+          b.textContent = '~' + h + '" tall';
+          media.appendChild(b);
+        }
+        var extras = mediaFor(card).slice(parseList(card.getAttribute('data-photos')).length || 1);
+        if (!extras.length || !media) return;
+        var thumbs = card.querySelector('.sk-thumbs');
+        if (!thumbs) {
+          thumbs = document.createElement('div');
+          thumbs.className = 'sk-thumbs';
+          thumbs.setAttribute('role', 'tablist');
+          var mainImg = card.querySelector('.sk-main-img');
+          var first = document.createElement('button');
+          first.type = 'button';
+          first.className = 'sk-thumb is-active';
+          first.setAttribute('data-src', mainImg ? mainImg.getAttribute('src') : '');
+          first.innerHTML = '<img src="' + (mainImg ? mainImg.getAttribute('src') : '') + '" alt="" loading="lazy">';
+          thumbs.appendChild(first);
+          media.parentNode.insertBefore(thumbs, media.nextSibling);
+        }
+        extras.forEach(function (it) {
+          var btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'sk-thumb has-tag' + (it.type === 'video' ? ' is-clip' : '');
+          btn.setAttribute('data-src', it.src);
+          btn.setAttribute('data-label', it.label);
+          if (it.type === 'video') btn.setAttribute('data-type', 'video');
+          btn.setAttribute('aria-label', 'View ' + it.label.toLowerCase());
+          if (it.type === 'video') btn.setAttribute('data-poster', it.poster || '');
+          btn.innerHTML = '<img src="' + (it.type === 'video' ? it.poster : it.src) + '" alt="" loading="lazy">' +
+            (it.type === 'video' ? '<span class="sk-thumb-play" aria-hidden="true">&#9654;</span>' : '') +
+            '<span class="sk-thumb-tag" aria-hidden="true">' + it.label + '</span>';
+          thumbs.appendChild(btn);
+        });
+        var counter = card.querySelector('.sk-photo-count');
+        if (counter) counter.textContent = '1 / ' + mediaFor(card).length;
+        if (!card.querySelector('.sk-media-label')) {
+          var lab = document.createElement('span');
+          lab.className = 'sk-media-label';
+          lab.setAttribute('aria-hidden', 'true');
+          lab.textContent = 'Main';
+          media.appendChild(lab);
+        }
+      });
+
+      // ---- Filter pills (incl. Sold Archive) -----------------------------
       var pills = document.querySelectorAll('.sk-pill');
-      var cards = document.querySelectorAll('.sk-card');
+      var gridCards = grid ? Array.prototype.slice.call(grid.querySelectorAll('.sk-card')) : [];
+      var gridSection = grid ? grid.parentNode : null;
       pills.forEach(function (pill) {
         pill.addEventListener('click', function () {
           var filter = pill.getAttribute('data-filter');
           pills.forEach(function (p) { p.classList.remove('is-active'); });
           pill.classList.add('is-active');
-          cards.forEach(function (card) {
+          if (filter === 'sold') {
+            if (gridSection) gridSection.hidden = true;
+            if (archive) { archive.hidden = false; archive.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+            return;
+          }
+          if (gridSection) gridSection.hidden = false;
+          gridCards.forEach(function (card) {
             var show = filter === 'all' || card.getAttribute('data-group') === filter;
             card.classList.toggle('is-hidden', !show);
           });
         });
       });
 
-      // Card thumbnail switching
+      // ---- Card thumbnail switching (photos + optional clip) -------------
       cards.forEach(function (card) {
+        var media = card.querySelector('.sk-media');
+        var stage = card.querySelector('.sk-stage');
         var mainImg = card.querySelector('.sk-main-img');
         var counter = card.querySelector('.sk-photo-count');
+        var labelEl = card.querySelector('.sk-media-label');
         var thumbs = card.querySelectorAll('.sk-thumb');
         var total = thumbs.length;
-        thumbs.forEach(function (btn) {
+        var video = null;
+        thumbs.forEach(function (btn, i) {
           btn.addEventListener('click', function () {
             var src = btn.getAttribute('data-src');
-            var idx = btn.getAttribute('data-idx');
-            if (mainImg && src) mainImg.src = src;
-            if (counter && idx) counter.textContent = idx + ' / ' + total;
+            var clip = btn.getAttribute('data-type') === 'video' || isVideo(src);
+            if (clip && stage) {
+              if (!video) {
+                video = document.createElement('video');
+                video.className = 'sk-main-video';
+                video.controls = true;
+                video.preload = 'metadata';
+                video.playsInline = true;
+                video.setAttribute('playsinline', '');
+                stage.appendChild(video);
+              }
+              video.src = src;
+              if (btn.getAttribute('data-poster')) video.poster = btn.getAttribute('data-poster');
+              video.hidden = false;
+              if (mainImg) mainImg.hidden = true;
+            } else {
+              if (video) { video.pause(); video.hidden = true; }
+              if (mainImg) { mainImg.hidden = false; if (src) mainImg.src = src; }
+            }
+            if (counter) counter.textContent = (i + 1) + ' / ' + total;
+            if (labelEl) labelEl.textContent = btn.getAttribute('data-label') || (i === 0 ? 'Main' : 'View ' + (i + 1));
             thumbs.forEach(function (t) { t.classList.remove('is-active'); });
             btn.classList.add('is-active');
           });
         });
       });
 
-      // Lightbox
+      // ---- Lightbox (photos + optional clip + thumbnail strip) ----------
       var lb = document.getElementById('sk-lightbox');
       var lbImg = document.getElementById('sk-lb-img');
+      var lbVideo = document.getElementById('sk-lb-video');
+      var lbStrip = document.getElementById('sk-lb-strip');
       var lbCap = document.getElementById('sk-lb-caption');
       var lbPrev = lb.querySelector('.sk-lb-prev');
       var lbNext = lb.querySelector('.sk-lb-next');
       var lbClose = lb.querySelector('.sk-lb-close');
-      var curPhotos = [];
+      var curItems = [];
       var curIdx = 0;
       var curTitle = '';
 
       function renderLb() {
-        lbImg.src = curPhotos[curIdx] || '';
-        lbImg.alt = curTitle;
-        lbCap.textContent = curTitle + (curPhotos.length > 1 ? ' (' + (curIdx + 1) + ' / ' + curPhotos.length + ')' : '');
-        var multi = curPhotos.length > 1;
+        var it = curItems[curIdx] || { src: '', type: 'image', label: '' };
+        if (it.type === 'video' && lbVideo) {
+          lbImg.hidden = true;
+          lbVideo.hidden = false;
+          lbVideo.src = it.src;
+        } else {
+          if (lbVideo) { lbVideo.pause(); lbVideo.hidden = true; }
+          lbImg.hidden = false;
+          lbImg.src = it.src;
+          lbImg.alt = curTitle;
+        }
+        var multi = curItems.length > 1;
+        lbCap.textContent = curTitle + (multi ? ' \u00b7 ' + it.label + ' (' + (curIdx + 1) + ' / ' + curItems.length + ')' : '');
         lbPrev.style.display = multi ? 'grid' : 'none';
         lbNext.style.display = multi ? 'grid' : 'none';
+        if (lbStrip) {
+          lbStrip.hidden = !multi;
+          Array.prototype.forEach.call(lbStrip.children, function (b, i) { b.classList.toggle('is-active', i === curIdx); });
+        }
       }
 
-      function openLb(photos, startSrc, title) {
-        curPhotos = photos;
+      function buildStrip() {
+        if (!lbStrip) return;
+        lbStrip.innerHTML = '';
+        curItems.forEach(function (it, i) {
+          var b = document.createElement('button');
+          b.type = 'button';
+          b.setAttribute('aria-label', 'Show ' + it.label.toLowerCase());
+          b.innerHTML = '<img src="' + (it.type === 'video' ? (it.poster || '') : it.src) + '" alt="">' +
+            '<span class="sk-thumb-tag" aria-hidden="true">' + (it.type === 'video' ? '\u25b6 Clip' : it.label) + '</span>';
+          b.addEventListener('click', function (e) { e.stopPropagation(); curIdx = i; renderLb(); });
+          lbStrip.appendChild(b);
+        });
+      }
+
+      function openLb(items, startSrc, title) {
+        curItems = items;
         curTitle = title;
-        curIdx = Math.max(0, photos.indexOf(startSrc));
+        curIdx = 0;
+        for (var i = 0; i < items.length; i++) { if (items[i].src === startSrc) { curIdx = i; break; } }
+        buildStrip();
         renderLb();
         lb.classList.add('is-open');
         lb.setAttribute('aria-hidden', 'false');
@@ -1216,6 +1686,7 @@
       function closeLb() {
         lb.classList.remove('is-open');
         lb.setAttribute('aria-hidden', 'true');
+        if (lbVideo) lbVideo.pause();
       }
 
       cards.forEach(function (card) {
@@ -1223,24 +1694,34 @@
         var mainImg = card.querySelector('.sk-main-img');
         var titleEl = card.querySelector('.sk-title');
         if (!stage || !mainImg) return;
-        stage.addEventListener('click', function () {
-          var photos = [];
-          try { photos = JSON.parse(card.getAttribute('data-photos') || '[]'); } catch (e) {}
-          var currentRel = mainImg.getAttribute('src') || '';
-          openLb(photos.length ? photos : [currentRel], currentRel, titleEl ? titleEl.textContent : '');
+        stage.addEventListener('click', function (e) {
+          if (e.target && e.target.tagName === 'VIDEO') return;
+          var items = mediaFor(card);
+          var active = card.querySelector('.sk-thumb.is-active');
+          var currentRel = (active && active.getAttribute('data-src')) || mainImg.getAttribute('src') || '';
+          openLb(items, currentRel, titleEl ? titleEl.textContent : '');
         });
       });
 
       lbClose.addEventListener('click', closeLb);
       lb.addEventListener('click', function (e) { if (e.target === lb) closeLb(); });
-      lbPrev.addEventListener('click', function () { curIdx = (curIdx - 1 + curPhotos.length) % curPhotos.length; renderLb(); });
-      lbNext.addEventListener('click', function () { curIdx = (curIdx + 1) % curPhotos.length; renderLb(); });
+      lbPrev.addEventListener('click', function () { curIdx = (curIdx - 1 + curItems.length) % curItems.length; renderLb(); });
+      lbNext.addEventListener('click', function () { curIdx = (curIdx + 1) % curItems.length; renderLb(); });
       document.addEventListener('keydown', function (e) {
         if (!lb.classList.contains('is-open')) return;
         if (e.key === 'Escape') closeLb();
-        if (e.key === 'ArrowLeft') { curIdx = (curIdx - 1 + curPhotos.length) % curPhotos.length; renderLb(); }
-        if (e.key === 'ArrowRight') { curIdx = (curIdx + 1) % curPhotos.length; renderLb(); }
+        if (e.key === 'ArrowLeft') { curIdx = (curIdx - 1 + curItems.length) % curItems.length; renderLb(); }
+        if (e.key === 'ArrowRight') { curIdx = (curIdx + 1) % curItems.length; renderLb(); }
       });
+
+      // ---- Kit embed fallback (same as newsletter.html) ------------------
+      setTimeout(function () {
+        var box = document.getElementById('newsletter-form');
+        if (!box || !box.querySelector('form')) {
+          var fb = document.getElementById('newsletter-fallback');
+          if (fb) fb.hidden = false;
+        }
+      }, 8000);
     })();
   </script>
 </body>
