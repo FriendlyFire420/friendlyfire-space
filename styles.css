@@ -1268,3 +1268,26 @@ a:focus-visible, button:focus-visible {
 @media (prefers-reduced-motion: reduce) {
   .qr-card { animation: none; }
 }
+
+/* Fire letters: moving fire inside the letters only */
+.ff-fireletters { position: relative; }
+.ff-fireletters-canvas {
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 3;
+  pointer-events: none;
+  display: none;
+  /* Keep the static wordmark's existing dark shadow. */
+  filter: drop-shadow(0 8px 28px rgba(0, 0, 0, 0.75));
+}
+.hero-wordmark.ff-fireletters > img { position: relative; z-index: 2; }
+.ff-fireletters.is-live > .ff-fireletters-canvas { display: block; }
+.ff-fireletters.is-live > img {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ff-fireletters.is-live > img { opacity: 1 !important; }
+  .ff-fireletters.is-live > .ff-fireletters-canvas { display: none !important; }
+}
