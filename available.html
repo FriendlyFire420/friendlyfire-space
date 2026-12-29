@@ -723,6 +723,19 @@
     .sk-lb-strip { position: static; transform: none; }
     .sk-lb-caption { position: static; transform: none; }
     .sk-lb-strip .sk-thumb-tag { font-size: 0.5rem; letter-spacing: 0.02em; }
+
+    /* === Framing fix (Dex, Dec 27, 2026): show the whole photo, no cropping === */
+    .sk-media { background: #0e0c0a; }
+    .sk-main-img {
+      object-fit: contain;
+      object-position: center center;
+      padding: 0.6rem;
+      background: #0e0c0a;
+    }
+    .sk-card:hover .sk-main-img { transform: none; }
+    .sk-thumb img { object-fit: contain; background: #0e0c0a; }
+    .sk-lb-strip img { object-fit: contain; }
+    .sk-lightbox img { object-fit: contain; }
   </style>
 </head>
 <body class="speakeasy-page">
